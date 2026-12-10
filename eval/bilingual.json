@@ -1,0 +1,22 @@
+[
+  {"id":"B01","lang":"rw","unit":3,"question":"Itegeko rya mbere rya Newton rivuga iki?","en":"What does Newton's first law say?","pages":[7],"key":[["inertia","inertiya"],["newton"]]},
+  {"id":"B02","lang":"rw","unit":5,"question":"Itandukaniro hagati y'uburemere (weight) n'ingano (mass) ni irihe?","en":"What is the difference between weight and mass?","pages":[14],"key":[["kg"],["mg"],["newton","N"]]},
+  {"id":"B03","lang":"rw","unit":7,"question":"Sobanura itegeko rya Hooke.","en":"Explain Hooke's law.","pages":[19],"key":[["kx"],["extension"]]},
+  {"id":"B04","lang":"rw","unit":9,"question":"Resistors ebyiri za 6 Ω na 3 Ω zifatanyije mu buryo bwa parallel. Resistance yose ni angahe?","en":"Two resistors of 6 Ω and 3 Ω are in parallel. What is the total resistance?","pages":[25],"key":[["2"]]},
+  {"id":"B05","lang":"rw","unit":6,"question":"Kuki ubushyuhe (heat) atari kimwe na temperature?","en":"Why is heat not the same as temperature?","pages":[16],"key":[["energy","ingufu"],["temperature"]]},
+  {"id":"B06","lang":"rw","unit":6,"question":"Ni ubuhe buryo butatu bwo guhererekanya ubushyuhe?","en":"What are the three ways heat is transferred?","pages":[18],"key":[["conduction"],["convection"],["radiation"]]},
+  {"id":"B07","lang":"rw","unit":10,"question":"Umuraba (wave) ni iki?","en":"What is a wave?","pages":[27],"key":[["energy","ingufu"],["matter"]]},
+  {"id":"B08","lang":"rw","unit":10,"question":"Radiyo ifite frequency ya 100 MHz. Wavelength yayo ni angahe?","en":"A radio station has a frequency of 100 MHz. What is its wavelength?","pages":[28],"key":[["3"],["f\\lambda","fλ","v = f","v=f"]]},
+  {"id":"B09","lang":"rw","unit":2,"question":"Itandukaniro hagati ya distance na displacement ni irihe?","en":"What is the difference between distance and displacement?","pages":[4],"key":[["scalar"],["vector"]]},
+  {"id":"B10","lang":"rw","unit":4,"question":"Ingufu (energy) ntishobora kuremwa cyangwa gusenywa. Sobanura iri hame.","en":"Energy can be neither created nor destroyed. Explain this principle.","pages":[11],"key":[["conservation"],["transform","form","ihinduka"]]},
+  {"id":"B11","lang":"rw","unit":8,"question":"Kuki inyubako zikenera umurindankuba (lightning conductor)?","en":"Why do buildings need a lightning conductor?","pages":[23],"key":[["earth","isi"],["charge"]]},
+  {"id":"B12","lang":"rw","unit":9,"question":"Kuki amazu acomekwa mu buryo bwa parallel?","en":"Why are houses wired in parallel?","pages":[25],"key":[["230"],["independ","switched","bitandukanye"]]},
+  {"id":"B13","lang":"rw","unit":5,"question":"Icyogajuru cya geostationary ni iki?","en":"What is a geostationary satellite?","pages":[15],"key":[["24"],["equator","ekwateri"]]},
+  {"id":"B14","lang":"rw","unit":1,"question":"Ikosa rya systematic ritandukaniye he n'irya random?","en":"How is a systematic error different from a random error?","pages":[3],"key":[["systematic"],["random"]]},
+  {"id":"B15","lang":"en","unit":3,"question":"Explain in Kinyarwanda: what is momentum and how is it calculated?","target":"rw","pages":[8],"key":[["mv"],["momentum"]]},
+  {"id":"B16","lang":"en","unit":4,"question":"Explain in Kinyarwanda: what is power and what is its unit?","target":"rw","pages":[12],"key":[["watt","W"],["\\frac{W}{t}","w/t","e/t"]]},
+  {"id":"B17","lang":"en","unit":7,"question":"Explain in Kinyarwanda what Young's modulus means.","target":"rw","pages":[20],"key":[["stress"],["strain"]]},
+  {"id":"B18","lang":"en","unit":2,"question":"Explain in Kinyarwanda what free fall is.","target":"rw","pages":[6],"key":[["9.8","g"]]},
+  {"id":"B19","lang":"en","unit":8,"question":"Explain in Kinyarwanda Coulomb's law.","target":"rw","pages":[22],"key":[["r^2","r²","kQ"]]},
+  {"id":"B20","lang":"en","unit":6,"question":"Explain in Kinyarwanda what specific heat capacity is.","target":"rw","pages":[17],"key":[["4200"],["kg"]]}
+]

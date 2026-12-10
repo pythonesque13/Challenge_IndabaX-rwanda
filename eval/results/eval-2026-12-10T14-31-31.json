@@ -1,0 +1,3976 @@
+{
+ "models": [
+  "openai:gpt-4.1-mini",
+  "openai:gpt-4o-mini",
+  "openai:gpt-5-mini"
+ ],
+ "judge": true,
+ "summary": [
+  {
+   "model": "openai:gpt-4.1-mini",
+   "n": 50,
+   "errors": 0,
+   "keyCoverage": 0.9722222222222222,
+   "citationAcc": 1,
+   "bilingualKey": 0.9,
+   "bilingualCitation": 1,
+   "languageOk": 1,
+   "judgeAccuracy": 2,
+   "judgeGrounded": 2,
+   "judgePedagogy": 2,
+   "p50": 4692,
+   "p95": 7198,
+   "costPerQ": 0.0011084599999999995,
+   "costPer200k": 221.6919999999999
+  },
+  {
+   "model": "openai:gpt-4o-mini",
+   "n": 50,
+   "errors": 0,
+   "keyCoverage": 0.9666666666666667,
+   "citationAcc": 0.9666666666666667,
+   "bilingualKey": 0.9,
+   "bilingualCitation": 1,
+   "languageOk": 1,
+   "judgeAccuracy": 2,
+   "judgeGrounded": 2,
+   "judgePedagogy": 1.98,
+   "p50": 3655,
+   "p95": 5476,
+   "costPerQ": 0.00041952000000000005,
+   "costPer200k": 83.90400000000001
+  },
+  {
+   "model": "openai:gpt-5-mini",
+   "n": 50,
+   "errors": 0,
+   "keyCoverage": 0.9888888888888889,
+   "citationAcc": 1,
+   "bilingualKey": 0.925,
+   "bilingualCitation": 1,
+   "languageOk": 1,
+   "judgeAccuracy": 2,
+   "judgeGrounded": 1.98,
+   "judgePedagogy": 1.98,
+   "p50": 3307,
+   "p95": 8662,
+   "costPerQ": 0.00102766,
+   "costPer200k": 205.53199999999998
+  }
+ ],
+ "rows": [
+  {
+   "id": "Q02",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "What are the dimensions of force?",
+   "hint": "Look at the table of derived quantities and their dimensions, especially the row for force.",
+   "answer": "Force is defined as mass times acceleration, $F = ma$. Mass has dimension [M], and acceleration has dimension [LT^{-2}]. Multiplying these gives the dimension of force as [MLT^{-2}]. This means force depends on mass, length, and time in this way.",
+   "pages": [
+    2,
+    7
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3917,
+   "tokensIn": 2347,
+   "tokensOut": 127,
+   "costUsd": 0.001142,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly defines force, uses the table, shows step-by-step reasoning, and explains the meaning of the dimensions clearly for a secondary student."
+   }
+  },
+  {
+   "id": "Q01",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "What is the difference between a base quantity and a derived quantity? Give one example of each.",
+   "hint": "What is the definition of base and derived quantities in the textbook?",
+   "answer": "A base quantity is a physical quantity that is fundamental and cannot be broken down into other quantities. It has its own unit defined by the International System of Units (SI). For example, length is a base quantity with the unit metre (m). A derived quantity is made by combining base quantities through multiplication or division. For example, velocity is a derived quantity because it is length divided by time, and its unit is metres per second (m/s).",
+   "pages": [
+    1
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4038,
+   "tokensIn": 2453,
+   "tokensOut": 151,
+   "costUsd": 0.001223,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly defines both base and derived quantities, gives clear examples from the passage, and explains the difference step-by-step in a way suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q03",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "How can dimensional analysis check if the equation v^2 = u^2 + 2as is correct?",
+   "hint": "Check the dimensions of each term in the equation and see if they are the same.",
+   "answer": "Dimensional analysis means writing the dimensions of each quantity in the equation. For the equation $v^2 = u^2 + 2as$:\n- Velocity $v$ and initial velocity $u$ both have dimensions [LT⁻¹], so $v^2$ and $u^2$ have dimensions [L²T⁻²].\n- Acceleration $a$ has dimensions [LT⁻²], and displacement $s$ has dimensions [L]. Multiplying gives $as$ with dimensions [L][LT⁻²] = [L²T⁻²].\nSince all terms have the same dimensions [L²T⁻²], the equation is dimensionally consistent and could be correct.",
+   "pages": [
+    2
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4770,
+   "tokensIn": 2514,
+   "tokensOut": 213,
+   "costUsd": 0.001346,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly checks the dimensions of each term, matches them to the passage, and explains the reasoning step by step, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q04",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "A rectangle is (5.0 ± 0.1) cm long and (2.0 ± 0.1) cm wide. What is its area with the error?",
+   "hint": "What is the formula for the area of a rectangle? How do you find the percentage error when multiplying two quantities?",
+   "answer": "The area A of a rectangle is length × width. Here, length = 5.0 cm ± 0.1 cm and width = 2.0 cm ± 0.1 cm. So, A = 5.0 × 2.0 = 10.0 cm². The relative error in length is 0.1/5.0 = 0.02, and in width is 0.1/2.0 = 0.05. The total relative error in area is 0.02 + 0.05 = 0.07. The absolute error in area is 0.07 × 10.0 = 0.7 cm². Therefore, the area with error is (10.0 ± 0.7) cm².",
+   "pages": [
+    3
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4822,
+   "tokensIn": 2522,
+   "tokensOut": 238,
+   "costUsd": 0.00139,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is fully correct, follows the textbook method, and explains each step clearly for a secondary student."
+   }
+  },
+  {
+   "id": "Q05",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "What is the difference between a systematic error and a random error?",
+   "hint": "Think about what causes each error and whether it always happens the same way or changes each time.",
+   "answer": "A systematic error is caused by a faulty instrument or method and always happens in the same direction. For example, if a vernier caliper has a zero error, all measurements will be off by the same amount. On the other hand, a random error is caused by unpredictable variations, like your reaction time when using a stopwatch. This error changes each time you measure. To reduce systematic errors, you can calibrate instruments or correct zero errors. To reduce random errors, you repeat measurements and take the average.",
+   "pages": [
+    3
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4159,
+   "tokensIn": 2491,
+   "tokensOut": 171,
+   "costUsd": 0.00127,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly distinguishes between systematic and random errors, gives textbook-supported causes and examples, and explains how to reduce each. The explanation is clear and step-by-step, matching the passages and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q06",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "What is the difference between distance and displacement?",
+   "hint": "Think about whether the measurement includes direction or not.",
+   "answer": "Distance is the total length of the path travelled, and it is a scalar quantity, meaning it has only magnitude (size) but no direction. Displacement is the straight-line distance from the starting point to the final point, and it is a vector quantity, meaning it has both magnitude and direction. For example, if you walk 300 m east and then 100 m west, your distance is 400 m (total path length), but your displacement is 200 m east (straight line from start to end).",
+   "pages": [
+    4
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4139,
+   "tokensIn": 1715,
+   "tokensOut": 174,
+   "costUsd": 0.000964,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is physically correct, fully supported by the passage, and gives a clear explanation with an example, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q07",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "A minibus starts from rest and accelerates at 2 m/s² for 5 s. What is its final velocity?",
+   "hint": "Use the equation $v = u + at$ where $u$ is initial velocity, $a$ is acceleration, and $t$ is time.",
+   "answer": "The minibus starts from rest, so initial velocity $u = 0$. Acceleration $a = 2$ m/s² and time $t = 5$ s. Using the formula $v = u + at$, we calculate final velocity as $v = 0 + 2 \\times 5 = 10$ m/s. So, the minibus's final velocity after 5 seconds is 10 m/s.",
+   "pages": [
+    5
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3906,
+   "tokensIn": 1577,
+   "tokensOut": 175,
+   "costUsd": 0.000911,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is fully correct, uses the correct equation, explains each step, and matches the passage example. Clear and well-structured for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q08",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "What does the area under a velocity-time graph represent?",
+   "hint": "What quantity is given by the area under a velocity–time graph according to the table?",
+   "answer": "The area under a velocity–time graph gives the displacement of the object. This is because velocity multiplied by time gives displacement. For example, if a car moves at 10 m/s for 5 seconds, the area under the graph (which is velocity × time = 10 × 5) equals 50 meters, the displacement. So, by finding the area under the velocity–time graph, you find how far and in which direction the object has moved.",
+   "pages": [
+    6
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3891,
+   "tokensIn": 1583,
+   "tokensOut": 169,
+   "costUsd": 0.000904,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer is correct, fully supported by the passage table, and gives a clear example and explanation suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q10",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "Is the acceleration zero at the highest point when a ball is thrown upwards?",
+   "hint": "What does the textbook say about acceleration at the highest point in free fall?",
+   "answer": "When a ball is thrown upwards, it slows down because gravity pulls it downwards. At the highest point, the ball's velocity is zero, but the acceleration is not zero. The acceleration is still equal to the acceleration due to gravity, about 9.8 m/s² downwards. This means gravity is still acting on the ball, pulling it down even at the highest point.",
+   "pages": [
+    6
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3049,
+   "tokensIn": 1822,
+   "tokensOut": 144,
+   "costUsd": 0.000959,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is physically correct, fully supported by the passage (which explicitly states acceleration is still g downwards at the highest point), and the explanation is clear and step-by-step for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q09",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "A stone is dropped from a bridge and hits the water after 3 s. How high is the bridge? Use g = 9.8 m/s².",
+   "hint": "Which formula relates distance fallen under gravity to time and acceleration?",
+   "answer": "When a stone is dropped, it falls freely under gravity with acceleration g = 9.8 m/s². The distance s fallen in time t is given by the formula: $s = \\frac{1}{2}gt^2$. Here, t = 3 s, so $s = \\frac{1}{2} \\times 9.8 \\times 3^2 = \\frac{1}{2} \\times 9.8 \\times 9 = 44.1$ meters. So, the bridge is 44.1 meters high.",
+   "pages": [
+    6
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3696,
+   "tokensIn": 1950,
+   "tokensOut": 191,
+   "costUsd": 0.001086,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula from the passage, substitutes values step-by-step, and explains reasoning clearly for a secondary student."
+   }
+  },
+  {
+   "id": "Q11",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "State Newton's first law of motion and explain inertia.",
+   "hint": "What does Newton's first law say about a body's motion when no external force acts on it?",
+   "answer": "Newton's first law states that a body remains at rest or keeps moving at a constant speed in a straight line unless a resultant external force acts on it. This means things don't change their motion by themselves. Inertia is the tendency of a body to resist any change in its motion. The bigger the mass of the body, the greater its inertia. For example, when a bus suddenly stops, passengers lurch forward because their bodies want to keep moving. Seat belts help by holding them back safely.",
+   "pages": [
+    7
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3413,
+   "tokensIn": 1433,
+   "tokensOut": 172,
+   "costUsd": 0.000848,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly states Newton's first law and explains inertia, using clear language and a relevant example from the passage. The explanation is step-by-step and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q12",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "A resultant force of 600 N acts on a motorcycle and rider of mass 200 kg. What is the acceleration?",
+   "hint": "Use Newton's second law: acceleration a = Force ÷ mass, or a = F/m.",
+   "answer": "According to Newton's second law, acceleration a = F/m. Here, the force F = 600 N and the mass m = 200 kg. So, a = 600 N ÷ 200 kg = 3 m/s². This means the motorcycle and rider accelerate at 3 meters per second squared.",
+   "pages": [
+    8
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3294,
+   "tokensIn": 2150,
+   "tokensOut": 136,
+   "costUsd": 0.001078,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly applies Newton's second law, uses the given values, and explains the calculation clearly and step-by-step, matching the passage and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q13",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "Are the weight of a book and the normal reaction of the table a Newton's third law pair?",
+   "hint": "Think about which bodies the forces act on and whether they are equal and opposite.",
+   "answer": "No, the weight of a book and the normal reaction from the table are not a Newton's third law pair. This is because both forces act on the same body — the book. Newton's third law pairs must act on different bodies. The third-law partner of the book's weight (the gravitational pull of the Earth on the book) is the gravitational pull of the book on the Earth. So, the weight of the book and the Earth's pull on the book form one pair, while the normal reaction force from the table acts on the book but is paired with the force the book exerts on the table.",
+   "pages": [
+    8
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3749,
+   "tokensIn": 1443,
+   "tokensOut": 190,
+   "costUsd": 0.000881,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is physically correct, fully grounded in the passages, and clearly explains the reasoning step-by-step, addressing the misconception and identifying the correct third-law pairs."
+   }
+  },
+  {
+   "id": "Q15",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "Why do airbags reduce injuries in a car crash?",
+   "hint": "Think about how impulse relates to force and time during a collision.",
+   "answer": "Airbags reduce injuries because they increase the time over which the force acts during a crash. According to Newton's second law, impulse equals force multiplied by time (Impulse = Ft). For the same change in momentum, if the time of impact increases, the force on the body decreases. This smaller force reduces the chance of serious injury. Airbags cushion the impact, spreading the force over a longer time and larger area, making crashes safer.",
+   "pages": [
+    8
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3203,
+   "tokensIn": 2106,
+   "tokensOut": 149,
+   "costUsd": 0.001081,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly explains the physics using impulse, relates to Newton's second law, and clearly connects increased time to reduced force and injury. All points are supported by the passages and reasoning is clear for a secondary student."
+   }
+  },
+  {
+   "id": "Q14",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "A 2 kg trolley moving at 3 m/s hits a stationary 1 kg trolley and they stick together. What is their common velocity?",
+   "hint": "Use the conservation of linear momentum formula for perfectly inelastic collisions: $m_1 u_1 + m_2 u_2 = (m_1 + m_2) v$.",
+   "answer": "Before collision, the 2 kg trolley moves at 3 m/s and the 1 kg trolley is stationary (0 m/s). Total momentum before collision is $2 \\times 3 + 1 \\times 0 = 6$ kg·m/s. After collision, they stick together, so total mass is $2 + 1 = 3$ kg and velocity is $v$. Using conservation of momentum: $6 = 3 \\times v$, so $v = \\frac{6}{3} = 2$ m/s. Their common velocity after collision is 2 m/s.",
+   "pages": [
+    9
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3851,
+   "tokensIn": 1910,
+   "tokensOut": 206,
+   "costUsd": 0.001094,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is fully correct, uses the correct formula, shows all steps, and is clear for a secondary student. All reasoning is supported by the passage and the worked example."
+   }
+  },
+  {
+   "id": "Q16",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "Is work done when you carry a jerrycan horizontally at constant height?",
+   "hint": "What is the angle between the lifting force and the horizontal displacement?",
+   "answer": "Work is done when a force moves its point of application in the direction of the force. When you carry a jerrycan horizontally at constant height, the lifting force is vertical while the displacement is horizontal. The angle between the force and displacement is 90°. Since work done is $W = Fd \\cos \\theta$, and $\\cos 90^\\circ = 0$, no work is done against gravity in this case.",
+   "pages": [
+    10
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3193,
+   "tokensIn": 1731,
+   "tokensOut": 158,
+   "costUsd": 0.000945,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly applies the formula, uses the correct angle, and explains why no work is done, matching the passage and giving clear reasoning."
+   }
+  },
+  {
+   "id": "Q19",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "State the principle of conservation of energy.",
+   "hint": "What does the principle say about energy in an isolated system?",
+   "answer": "The principle of conservation of energy says that energy cannot be created or destroyed. It can only change from one form to another. This means the total energy in a system that does not exchange energy with its surroundings stays the same all the time.",
+   "pages": [
+    11
+   ],
+   "in_book": true,
+   "keyCoverage": 0.6666666666666666,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2498,
+   "tokensIn": 1720,
+   "tokensOut": 112,
+   "costUsd": 0.000867,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly states the principle, explains it in simple terms, and relates it to an isolated system, matching the passage and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q17",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "A 0.5 kg mango falls from a branch 5 m high. What is its speed just before it hits the ground?",
+   "hint": "Use the energy conservation formula: gravitational potential energy converts to kinetic energy, so $mgh = \\frac{1}{2}mv^2$.",
+   "answer": "The mango has mass $m = 0.5$ kg and falls from height $h = 5$ m. Using gravitational acceleration $g = 9.8$ m/s², the potential energy at the top is $mgh = 0.5 \\times 9.8 \\times 5 = 24.5$ J. This energy becomes kinetic energy just before hitting the ground: $\\frac{1}{2}mv^2 = 24.5$. Canceling mass $m$ from both sides, we get $v = \\sqrt{2gh} = \\sqrt{2 \\times 9.8 \\times 5} = \\sqrt{98} \\approx 9.9$ m/s. So, the speed just before impact is about 9.9 m/s.",
+   "pages": [
+    11
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4479,
+   "tokensIn": 1995,
+   "tokensOut": 246,
+   "costUsd": 0.001192,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is physically correct, follows the passage's method, and explains each step clearly for a secondary student."
+   }
+  },
+  {
+   "id": "Q18",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "A pump lifts 600 kg of water through 10 m in 2 minutes using 700 W of electrical power. What is its efficiency?",
+   "hint": "Calculate the useful power output by finding the work done (energy output) and dividing by time, then use efficiency formula: Efficiency = (useful power output / input power) × 100%.",
+   "answer": "First, calculate the useful work done to lift the water: Work = mgh = 600 kg × 9.8 m/s² × 10 m = 58,800 J. The time is 2 minutes = 120 seconds. Useful power output = Work / time = 58,800 J / 120 s = 490 W. Input power is given as 700 W. Efficiency = (useful power output / input power) × 100% = (490 / 700) × 100% = 70%. So, the pump's efficiency is 70%.",
+   "pages": [
+    12
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3932,
+   "tokensIn": 1871,
+   "tokensOut": 209,
+   "costUsd": 0.001083,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is fully correct, follows the passages, and explains each step clearly for a secondary student."
+   }
+  },
+  {
+   "id": "Q20",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "What happens to the gravitational force between two masses if the distance between them doubles?",
+   "hint": "Think about how the force depends on the distance between the masses according to Newton's law of universal gravitation.",
+   "answer": "Newton's law says the gravitational force between two masses is inversely proportional to the square of the distance between them: $F = \\frac{G m_1 m_2}{r^2}$. If the distance $r$ doubles, it becomes $2r$. So the force becomes $F' = \\frac{G m_1 m_2}{(2r)^2} = \\frac{G m_1 m_2}{4r^2} = \\frac{F}{4}$. This means the force becomes four times smaller when the distance doubles.",
+   "pages": [
+    13
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3949,
+   "tokensIn": 1934,
+   "tokensOut": 199,
+   "costUsd": 0.001092,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is physically correct, fully grounded in the passage, and explains step-by-step how doubling the distance affects the force, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q22",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "What is a geostationary satellite?",
+   "hint": "Look for the description of geostationary satellites in the passage.",
+   "answer": "A geostationary satellite is a satellite that orbits Earth above the equator at about 36,000 km height. It moves in the same direction as Earth's rotation and takes 24 hours to complete one orbit. Because of this, it appears fixed above one point on the ground. This makes it very useful for television and weather satellites.",
+   "pages": [
+    15
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3054,
+   "tokensIn": 791,
+   "tokensOut": 132,
+   "costUsd": 0.000528,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is accurate, fully grounded in the passage, and clearly explains what a geostationary satellite is, including its orbit, period, position, and uses."
+   }
+  },
+  {
+   "id": "Q21",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "What is the difference between mass and weight?",
+   "hint": "Think about what mass and weight measure and how they change with location.",
+   "answer": "Mass is the amount of matter in an object and it does not change no matter where the object is. It is measured in kilograms (kg). Weight is the force of gravity acting on that mass. Weight depends on the gravitational field strength (g) at the place where the object is. Weight is calculated by the formula $W = mg$, where $m$ is mass and $g$ is gravitational field strength. Weight is measured in newtons (N). For example, a person with mass 70 kg weighs about 686 N on Earth but only about 113 N on the Moon because the Moon's gravity is weaker.",
+   "pages": [
+    14
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4489,
+   "tokensIn": 1725,
+   "tokensOut": 197,
+   "costUsd": 0.001005,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer clearly distinguishes mass and weight, uses correct definitions and units, explains dependence on location, and gives a relevant example, all supported by the passage and appropriate for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q23",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "Why is heat not the same thing as temperature?",
+   "hint": "What does the book say about the difference between heat and temperature?",
+   "answer": "Heat is energy transferred from a hotter body to a colder body because of a temperature difference. Temperature is a measure of how hot or cold a body is, related to the average kinetic energy of its particles. For example, a bathtub of warm water contains more internal energy (heat) than a cup of boiling water, even though the cup's temperature is higher. So, heat is energy in transfer, while temperature measures how hot something is.",
+   "pages": [
+    16
+   ],
+   "in_book": true,
+   "keyCoverage": 0.5,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3643,
+   "tokensIn": 1754,
+   "tokensOut": 159,
+   "costUsd": 0.000956,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly distinguishes heat and temperature using textbook definitions, gives a relevant example from the passage, and explains the difference clearly and step-by-step."
+   }
+  },
+  {
+   "id": "Q24",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "How much heat is needed to warm 2 kg of water from 20 °C to 70 °C?",
+   "hint": "Use the formula for heat transfer: $Q = mc\\Delta\\theta$ where $m$ is mass, $c$ is specific heat capacity, and $\\Delta\\theta$ is temperature change.",
+   "answer": "The mass $m = 2$ kg, specific heat capacity of water $c = 4200$ J/kg·K, and temperature change $\\Delta\\theta = 70 - 20 = 50$ °C. Using $Q = mc\\Delta\\theta$, we get $Q = 2 \\times 4200 \\times 50 = 420,000$ J or 420 kJ. So, 420 kJ of heat is needed.",
+   "pages": [
+    17
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3890,
+   "tokensIn": 1988,
+   "tokensOut": 192,
+   "costUsd": 0.001102,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula, substitutes values accurately, and explains each step clearly, matching the worked example in the passage."
+   }
+  },
+  {
+   "id": "Q27",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "What happens to the stiffness when two identical springs are joined in parallel?",
+   "hint": "Look at the formula for the effective spring constant when springs are joined in parallel.",
+   "answer": "When two identical springs are joined in parallel, their effective spring constant adds up. This means the total stiffness becomes twice the stiffness of one spring. So, the combined spring is stiffer and stretches half as much under the same load compared to a single spring.",
+   "pages": [
+    20
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2883,
+   "tokensIn": 1705,
+   "tokensOut": 133,
+   "costUsd": 0.000895,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly explains that the effective spring constant doubles for two identical springs in parallel, matches the passage formula, and gives a clear, step-by-step explanation suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q25",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "Explain the three modes of heat transfer.",
+   "hint": "What are the three ways heat can move from one place to another, and does each need a medium?",
+   "answer": "Heat can be transferred in three ways: conduction, convection, and radiation. Conduction happens when vibrating particles pass energy to their neighbors, mainly in solids, like a metal spoon getting hot in tea. Convection occurs in liquids and gases when warm fluid rises because it becomes less dense, and cooler fluid sinks, like land and sea breezes near Lake Kivu. Radiation transfers heat by electromagnetic waves (infrared), which can travel through a vacuum, for example, heat from the Sun reaching Earth. So, conduction and convection need a medium, but radiation does not.",
+   "pages": [
+    18
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4010,
+   "tokensIn": 1835,
+   "tokensOut": 190,
+   "costUsd": 0.001038,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly and completely explains all three modes of heat transfer, uses examples from the passage, and clearly states whether a medium is needed. The explanation is clear and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q26",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "State Hooke's law.",
+   "hint": "What is the relationship between the force applied to a spring and its extension within the elastic limit?",
+   "answer": "Hooke's law states that within the elastic limit, the extension of a spring is directly proportional to the load (force) applied. This means if you pull a spring gently, the more force you apply, the more it stretches, but only up to a certain point. Mathematically, it is written as $F = kx$, where $F$ is the force in newtons, $x$ is the extension in meters, and $k$ is the spring constant which tells how stiff the spring is.",
+   "pages": [
+    19
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": false,
+   "latencyMs": 4895,
+   "tokensIn": 1495,
+   "tokensOut": 183,
+   "costUsd": 0.000891,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly states Hooke's law, explains the proportionality, gives the formula, defines the terms, and is clear and age-appropriate. All details are supported by the passages."
+   }
+  },
+  {
+   "id": "Q28",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "Two charges of +2 µC and -3 µC are 0.3 m apart. What is the force between them?",
+   "hint": "Use Coulomb's law: $F = \\frac{k Q_1 Q_2}{r^2}$, where $k = 9.0 \\times 10^{9}$ N m² C⁻².",
+   "answer": "Given charges: $Q_1 = +2 \\mu C = 2 \\times 10^{-6}$ C, $Q_2 = -3 \\mu C = -3 \\times 10^{-6}$ C, distance $r = 0.3$ m. Using Coulomb's law: \n\n$F = \\frac{9.0 \\times 10^{9} \\times 2 \\times 10^{-6} \\times 3 \\times 10^{-6}}{(0.3)^2} = \\frac{9.0 \\times 10^{9} \\times 6 \\times 10^{-12}}{0.09} = \\frac{54 \\times 10^{-3}}{0.09} = 0.6$ N.\n\nThe force is attractive because the charges are opposite in sign.",
+   "pages": [
+    22
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": false,
+   "latencyMs": 5183,
+   "tokensIn": 1921,
+   "tokensOut": 275,
+   "costUsd": 0.001208,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula, substitutes values accurately, shows all calculation steps, and explains the direction of the force. All reasoning is grounded in the passage and clearly explained for a secondary student."
+   }
+  },
+  {
+   "id": "Q30",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "A student hears an echo from a cliff 2 s after shouting. How far is the cliff? Speed of sound 343 m/s.",
+   "hint": "Use the echo distance formula: distance = (speed × time) ÷ 2.",
+   "answer": "The echo time is 2 seconds. Sound travels to the cliff and back, so the total distance is twice the cliff distance. Using the formula: distance to cliff = (speed of sound × time) ÷ 2 = (343 m/s × 2 s) ÷ 2 = 343 m. So, the cliff is 343 meters away.",
+   "pages": [
+    29
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3109,
+   "tokensIn": 1919,
+   "tokensOut": 142,
+   "costUsd": 0.000995,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula from the passage, explains the reasoning step-by-step, and is clear for a secondary student."
+   }
+  },
+  {
+   "id": "Q29",
+   "set": "curriculum",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "en",
+   "question": "A 6 Ω and a 3 Ω resistor are in parallel across a 12 V battery. What is the total resistance and the total current?",
+   "hint": "Use the formula for total resistance in parallel: \\( \\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2} \\), then use Ohm's law \\( I = \\frac{V}{R} \\) to find the total current.",
+   "answer": "For resistors in parallel, total resistance \\( R \\) is given by \\( \\frac{1}{R} = \\frac{1}{6} + \\frac{1}{3} = \\frac{1}{6} + \\frac{2}{6} = \\frac{3}{6} = \\frac{1}{2} \\). So, \\( R = 2 \\) ohms. Using Ohm's law, total current \\( I = \\frac{V}{R} = \\frac{12}{2} = 6 \\) amperes. So, the total resistance is 2 Ω and the total current is 6 A.",
+   "pages": [
+    25
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4692,
+   "tokensIn": 1667,
+   "tokensOut": 253,
+   "costUsd": 0.001072,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly applies the parallel resistance formula and Ohm's law, matches the worked example, and explains each step clearly for a secondary student."
+   }
+  },
+  {
+   "id": "B01",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Itegeko rya mbere rya Newton rivuga iki?",
+   "hint": "Itegeko rya mbere rya Newton rivuga iki ku mubiri uri mu ruhande rumwe cyangwa ugenda buhoro?",
+   "answer": "Itegeko rya mbere rya Newton, rizwi kandi nka 'itegeko ry'ubudahangarwa (law of inertia)', rivuga ko: Umubiri uba uhagaze cyangwa ukomeza kugenda umuvuduko uhagaze mu murongo uhamye keretse iyo hari imbaraga (force) zikomeye ziturutse hanze zimugizeho ingaruka. Ibi bisobanura ko umubiri udashaka guhindura uko wifata, niba nta kintu kimuteranya. Urugero, iyo imodoka ihagaze, izakomeza guhagarara kugeza igihe imbaraga ziturutse hanze zimuyoboye kugenda. Ibi bituma abagenzi mu modoka bahungabana iyo imodoka ihagarara byihuse, kuko umubiri wabo ushaka gukomeza kugenda uko wari uri mbere.",
+   "pages": [
+    7
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5691,
+   "tokensIn": 1777,
+   "tokensOut": 269,
+   "costUsd": 0.001141,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly states Newton's first law, explains inertia, and gives a clear example, all grounded in the passages and explained step-by-step for a 16-year-old."
+   }
+  },
+  {
+   "id": "B02",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Itandukaniro hagati y'uburemere (weight) n'ingano (mass) ni irihe?",
+   "hint": "Ni iki gitandukanya uburemere (weight) n'ingano (mass) mu buryo bw'imbaraga n'uburemere?",
+   "answer": "Uburemere (weight) ni imbaraga (force) rukurura ikintu ku isi cyangwa ahandi hantu hari umurima wa rukurura (gravitational field). Uburemere bugereranywa na formule $W = mg$, aho $m$ ari ingano (mass) y'ikintu, na $g$ ari imbaraga za rukurura ku kintu (gravitational field strength). Ingano (mass) ni umubare w'ibintu biri mu kintu, ntihinduka aho uri hose, niyo mpamvu ari igipimo cy'ibintu (amount of matter). Uburemere bushobora guhinduka bitewe n'aho uri (nka ku isi cyangwa ku kwezi), ariko ingano ntihinduka. Urugero, umuntu ufite ingano ya 70 kg aba afite uburemere bwa 686 N ku isi (aho $g \thickapprox 9.8$ N/kg), ariko ku kwezi aho $g \thickapprox 1.6$ N/kg, uburemere bwe bugabanuka cyane, ariko ingano ye iracyari 70 kg.",
+   "pages": [
+    14
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 6788,
+   "tokensIn": 2431,
+   "tokensOut": 334,
+   "costUsd": 0.001507,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer clearly distinguishes mass and weight, uses correct formulas, gives a relevant example, and all statements are supported by the passage. Reasoning is step-by-step and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "B04",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Resistors ebyiri za 6 Ω na 3 Ω zifatanyije mu buryo bwa parallel. Resistance yose ni angahe?",
+   "hint": "Ni iyihe formule ikoreshwa mu kubara resistance yose mu buryo bwa parallel?",
+   "answer": "Mu buryo bwa parallel, resistance yose $R$ ibarwa ukoresheje formule: $\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2}$. Dufite resistors ebyiri: $R_1 = 6 \\ \\Omega$ na $R_2 = 3 \\ \\Omega$. Kubara: $\\frac{1}{R} = \\frac{1}{6} + \\frac{1}{3} = \\frac{1}{6} + \\frac{2}{6} = \\frac{3}{6} = \\frac{1}{2}$. Bivuze ko $R = 2 \\ \\Omega$. Resistance yose ni 2 ohms.",
+   "pages": [
+    25
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5257,
+   "tokensIn": 2226,
+   "tokensOut": 258,
+   "costUsd": 0.001303,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula, shows all calculation steps, and matches the worked example in the passage. The explanation is clear and appropriate for a secondary student."
+   }
+  },
+  {
+   "id": "B03",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Sobanura itegeko rya Hooke.",
+   "hint": "Ni iki kigaragaza itegeko rya Hooke ku bijyanye n'uburebure bw'umugozi (spring) n'imbaraga zishyizweho?",
+   "answer": "Itegeko rya Hooke rivuga ko mu gihe umugozi (spring) uri mu rugero rw'ubushobozi bwo kwaguka (elastic limit), uburebure wongereye (extension) buba bungana n'imbaraga (force) zishyizweho. Ibi bivuze ko imbaraga $F$ zingana na $kx$, aho $k$ ari ikigereranyo cy'umugozi (spring constant) kandi $x$ ari uburebure wongereye. Urugero, niba ushyizeho uburemere butera imbaraga zingana na 1 N, umugozi wongera uburebure bwa 0.02 m, $k$ iba 50 N/m. Ibi bituma umugozi ufata imiterere yoroheje cyangwa ikomeye bitewe na $k$. Ni byiza kumenya ko extension ari ukongeraho uburebure, si uburebure bwose bw'umugozi.",
+   "pages": [
+    19
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 6213,
+   "tokensIn": 1722,
+   "tokensOut": 306,
+   "costUsd": 0.001178,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly explains Hooke's law, gives the formula, defines terms, provides a relevant example, and clarifies the meaning of extension, all supported by the passages and clearly explained for a secondary student."
+   }
+  },
+  {
+   "id": "B05",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Kuki ubushyuhe (heat) atari kimwe na temperature?",
+   "hint": "Ni iki gitandukanya ubushyuhe (heat) na temperature mu buryo bw'imbaraga n'ibipimo?",
+   "answer": "Ubushyuhe (heat) ni ingufu (energy) ziva ku kintu gifite ubushyuhe bwinshi zijya ku kindi gifite ubushyuhe buke kubera itandukaniro rya temperature. Ubushyuhe bupimwa mu joules (J). Temperature ni igipimo cy'ubushyuhe bw'umubiri, kigaragaza uko ibintu bishyushye cyangwa bikonje, kandi gipimwa mu kelvin (K). Urugero, amazi mu gikombe ashobora kuba afite temperature nyinshi ariko ubushyuhe buke ugereranyije n'ubw'amazi mu gikombe kinini gifite temperature ntoya, kuko ubushyuhe bushingiye ku ngano y'ingufu zose ziri mu kintu. Ni yo mpamvu ubushyuhe na temperature atari bimwe.",
+   "pages": [
+    16
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5244,
+   "tokensIn": 2104,
+   "tokensOut": 266,
+   "costUsd": 0.001267,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer clearly distinguishes heat (energy transfer, joules) and temperature (measure of hotness, kelvin), uses textbook definitions, and gives a relevant example from the passage. Reasoning is step-by-step and age-appropriate."
+   }
+  },
+  {
+   "id": "B07",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Umuraba (wave) ni iki?",
+   "hint": "Ni iki umuraba (wave) ukora ku ngufu (energy)?",
+   "answer": "Umuraba (wave) ni ihindagurika (disturbance) rihinduranya ingufu (energy) riva ahantu hamwe rikajya ahandi hatimukanwa ibintu (matter). Ibi bisobanura ko ibice bigize ikintu umuraba unyuramo bihita bihindagurika gusa, ntibimuke. Urugero, umuraba w'amazi utuma amazi ahindagurika ariko ntahindure aho ari. Hariho amoko abiri y'imiraba: umuraba utemba uva ku ruhande (transverse wave) aho ibice bihindagurika ku buryo butandukanye n'aho umuraba utembera, n'umuraba utemba mu murongo umwe n'aho umuraba utembera (longitudinal wave).",
+   "pages": [
+    27
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 7000,
+   "tokensIn": 1846,
+   "tokensOut": 241,
+   "costUsd": 0.001124,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly defines a wave, explains energy transfer without matter transfer, gives a clear example, and distinguishes between transverse and longitudinal waves, all supported by the passage and explained step-by-step."
+   }
+  },
+  {
+   "id": "B08",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Radiyo ifite frequency ya 100 MHz. Wavelength yayo ni angahe?",
+   "hint": "Fata formule y'umuvuduko w'umuraba (wave speed): $v = f \times \\lambda$, hanyuma ukureho wavelength $\\lambda = \\frac{v}{f}$.",
+   "answer": "Frequency (frequency) ya radiyo ni 100 MHz, bivuze 100 × 10^6 Hz. Umuvuduko (speed) w'umuraba wa radiyo ni $3 \\times 10^8$ m/s. Dukoresheje formule $\\lambda = \\frac{v}{f}$ tubona wavelength: $\\lambda = \\frac{3 \\times 10^8}{100 \\times 10^6} = 3$ m. Bivuze ko wavelength ya radiyo ari metero 3.",
+   "pages": [
+    28
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 7198,
+   "tokensIn": 2213,
+   "tokensOut": 232,
+   "costUsd": 0.001256,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly uses the wave equation, converts MHz to Hz, substitutes values, and explains each step clearly. All reasoning is grounded in the passage and is appropriate for a secondary student."
+   }
+  },
+  {
+   "id": "B06",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Ni ubuhe buryo butatu bwo guhererekanya ubushyuhe?",
+   "hint": "Ni ubuhe buryo butatu bwo guhererekanya ubushyuhe bivugwa mu isomo?",
+   "answer": "Hariho uburyo butatu bwo guhererekanya ubushyuhe (heat transfer): 1) Gutambuka (conduction): aho uturemangingo tw'ikintu dushyuha tukohereza ubushyuhe ku duturangingo duturanye, cyane cyane mu bikomoka ku byuma. Urugero ni nk'icyuma cy'ikiyiko gishyushye mu mazi ashyushye. 2) Gutembera (convection): aho amazi cyangwa umwuka ushyushye wiyongera uburemere bukagabanuka ukazamuka, naho amazi cyangwa umwuka ukonje ukamanuka. Urugero ni nk'umuyaga uva ku kiyaga ugera ku butaka. 3) Kwaka (radiation): aho ubushyuhe butambuka mu miraba y'urumuri (infrared waves) idakeneye ikintu hagati. Urugero ni ubushyuhe buturuka ku izuba bugera ku isi. Ibi bisobanuro biri ku ipaji ya 18.",
+   "pages": [
+    18
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 7092,
+   "tokensIn": 2121,
+   "tokensOut": 309,
+   "costUsd": 0.001343,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly names and explains all three modes of heat transfer, gives examples matching the passage, and uses clear, step-by-step reasoning suitable for a 16-year-old. All details are grounded in the passage."
+   }
+  },
+  {
+   "id": "B09",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Itandukaniro hagati ya distance na displacement ni irihe?",
+   "hint": "Ni iki distance na displacement bivuga, kandi ni gute bitandukana mu buryo bw'uburebure n'icyerekezo?",
+   "answer": "Distance (intera) ni uburebure bwose umuntu cyangwa ikintu cyagenze, nta cyo ureba ku cyerekezo. Ni scalar, bivuze ko ifite agaciro gusa nta cyerekezo. Displacement (kwimuka) ni intera ihagaze hagati y'aho umuntu yatangiriye n'aho ageze, ariko ifite icyerekezo. Ni vector, bivuze ko ifite agaciro n'icyerekezo. Urugero: niba umuntu yagenze 300 m ajya i isoko, hanyuma agaruka 100 m, distance ni 400 m, ariko displacement ni 200 m mu cyerekezo kimwe (uburasirazuba).",
+   "pages": [
+    4
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5054,
+   "tokensIn": 2062,
+   "tokensOut": 234,
+   "costUsd": 0.001199,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer clearly defines both terms, distinguishes scalar/vector nature, and uses the textbook example to illustrate the difference. Reasoning is step-by-step and age-appropriate."
+   }
+  },
+  {
+   "id": "B10",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Ingufu (energy) ntishobora kuremwa cyangwa gusenywa. Sobanura iri hame.",
+   "hint": "Ni iyihe ngingo ivuga ko ingufu zidashobora kuremwa cyangwa gusenywa?",
+   "answer": "Iri hame ni ihame ry'ububiko bw'ingufu (Principle of conservation of energy). Rivuga ko ingufu ntizishobora kuremwa cyangwa gusenywa, ahubwo zishobora gusa guhindurwamo izindi ngufu. Ibi bisobanuye ko ingufu zose ziri mu sisitemu itagira icyo ikorana n'ibindi (isolated system) ziguma zingana. Urugero, ingufu zishobora kuva ku ngufu z'ububiko bw'uburemere (gravitational potential energy) zikaba ingufu z'umuvuduko (kinetic energy), ariko umubare wazo ntuhinduka.",
+   "pages": [
+    11
+   ],
+   "in_book": true,
+   "keyCoverage": 0.5,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5229,
+   "tokensIn": 2371,
+   "tokensOut": 229,
+   "costUsd": 0.001315,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly identifies and explains the principle of conservation of energy, uses textbook language, gives a clear example, and is well-structured for a secondary student."
+   }
+  },
+  {
+   "id": "B12",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Kuki amazu acomekwa mu buryo bwa parallel?",
+   "hint": "Reba mu gice kivuga ku buryo insinga zihuza amazu (resistors) mu buryo bwa parallel.",
+   "answer": "Amazu acomekwa mu buryo bwa parallel kugira ngo buri gikoresho cyose kibone voltage yuzuye ya mains (230 V mu Rwanda). Ibi bituma buri gikoresho gishobora gukora neza kandi kigahindurwa ku giti cyacyo nta nkomyi. Mu buryo bwa parallel, voltage ihora ari imwe kuri buri gikoresho, kandi n'iyo kimwe cyacitse, ibindi biracyakora. Ibi bitandukanye no gucomeka mu buryo bwa series aho voltage igabanywa kandi n'iyo kimwe cyacitse, byose bihagarara.",
+   "pages": [
+    25
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5070,
+   "tokensIn": 1945,
+   "tokensOut": 200,
+   "costUsd": 0.001098,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly explains that parallel wiring gives each appliance full voltage, allows independent operation, and continues working if one branch fails, all supported by the passage and explained clearly."
+   }
+  },
+  {
+   "id": "B11",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Kuki inyubako zikenera umurindankuba (lightning conductor)?",
+   "hint": "Reba aho bavuga ku ngaruka z'umuraba (lightning) n'akamaro k'umurindankuba mu nyubako.",
+   "answer": "Umuraba (lightning) ni umuraba ukomeye cyane wibanda ku nyubako, ushobora gutera inkongi cyangwa kwangiza ibintu. Mu Rwanda, umuraba ugera cyane ku butaka, bityo inyubako zikenera umurindankuba (lightning conductor) kugira ngo ufashe umuraba gucishwa mu butaka butabangamiye abantu cyangwa ibintu. Umurindankuba utanga inzira yoroheje kandi ifite ubudahangarwa buke, ifasha umuraba kugera ku isi mu buryo butekanye, bityo ukirinda ko umuraba wangiza inyubako cyangwa abantu bari muri zo.",
+   "pages": [
+    23
+   ],
+   "in_book": true,
+   "keyCoverage": 0.5,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5463,
+   "tokensIn": 1969,
+   "tokensOut": 231,
+   "costUsd": 0.001157,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly explains the danger of lightning, Rwanda's high risk, and how a lightning conductor provides a safe low-resistance path to earth, all supported by the passage. Reasoning is clear and step-by-step."
+   }
+  },
+  {
+   "id": "B13",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Icyogajuru cya geostationary ni iki?",
+   "hint": "Reba ibisobanuro by'icyogajuru cya geostationary mu gice cya satellites na orbits.",
+   "answer": "Icyogajuru cya geostationary ni icyogajuru kibungabunga umwanya uhagaze hejuru y'ubutaka ku murongo w'ikibumbano (equator). Kinyura mu cyerekezo kimwe n'uko isi izenguruka, kandi kigira igihe cy'uzenguruka cy'amasaha 24, bityo kigaragara nk'aho gihagaze ahantu hamwe ku butaka. Ibi bituma gikoreshwa cyane mu itumanaho rya televiziyo no guhanahana amakuru y'ikirere (weather satellites).",
+   "pages": [
+    15
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5120,
+   "tokensIn": 1140,
+   "tokensOut": 225,
+   "costUsd": 0.000816,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly defines a geostationary satellite, explains its orbit, period, and practical uses, all grounded in the passage and clearly explained for a secondary student."
+   }
+  },
+  {
+   "id": "B15",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda: what is momentum and how is it calculated?",
+   "hint": "Momentum ni ingano ibarwa nka produit y'uburemere (mass) n'umuvuduko (velocity): $p = mv$.",
+   "answer": "Momentum (momentum) ni ingano igaragaza uburyo ikintu kiri mu muvuduko runaka gifite imbaraga zo gukomeza kugenda. Ibarwa nka produit y'uburemere (mass) y'ikintu n'umuvuduko (velocity) wacyo. Formula ni $p = mv$, aho $p$ ari momentum, $m$ ari uburemere mu kg, na $v$ ari umuvuduko mu m/s. Momentum ifite icyerekezo kimwe n'umuvuduko, kandi ifite unit ya kg m/s. Iyi ngano ifasha gusobanura ingaruka z'ibintu mu mikorere y'imbaraga no mu kugenda kwabo.",
+   "pages": [
+    8
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5080,
+   "tokensIn": 1302,
+   "tokensOut": 230,
+   "costUsd": 0.000889,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly defines momentum, gives the formula, units, and explains its vector nature, all grounded in the passage and clearly explained for a secondary student."
+   }
+  },
+  {
+   "id": "B14",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Ikosa rya systematic ritandukaniye he n'irya random?",
+   "hint": "Reba impamvu zitera buri bwoko bw'ikosa mu bipimo (measurement errors).",
+   "answer": "Ikosa rya systematic (systematic error) riterwa n'ikibazo mu gikoresho cyangwa uburyo bukoreshwa, rikaba rihora riri mu cyerekezo kimwe. Urugero ni nka zero error ku gipimo cya vernier caliper. Kugabanya iri kosa bisaba gukosora no guhindura igikoresho. Ku rundi ruhande, ikosa rya random (random error) riterwa n'impinduka zidateganijwe, urugero ni igihe umuntu afata igihe akoresheje isaha ya stopwatch. Kugabanya iri kosa bisaba gusubiramo ibipimo inshuro nyinshi ukabona agaciro ka average (mean).",
+   "pages": [
+    3
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5234,
+   "tokensIn": 2216,
+   "tokensOut": 221,
+   "costUsd": 0.00124,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer clearly distinguishes causes, examples, and reduction methods for both error types, all grounded in the passage and explained step-by-step."
+   }
+  },
+  {
+   "id": "B16",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda: what is power and what is its unit?",
+   "hint": "Power ni igipimo cy'akazi gakorwa mu gihe runaka, cyangwa ingufu zihindurwamo mu gihe runaka.",
+   "answer": "Imbaraga (power) ni uburyo bwo gupima umuvuduko akazi gakorwa cyangwa ingufu zihindurwamo. Iyo umuntu akora akazi runaka mu gihe runaka, imbaraga ni akazi gakorwa kagabanyije n'igihe cyakoreshejwe. Formula yayo ni $P = \\frac{W}{t}$ aho $P$ ari imbaraga, $W$ ari akazi, na $t$ ari igihe. Igipimo cy'imbaraga ni watt (W), aho 1 watt = 1 joule ku isegonda (1 W = 1 J s⁻¹). Urugero, niba umuntu akora akazi ka 10 joules mu masegonda 2, imbaraga ni $\\frac{10}{2} = 5$ watts.",
+   "pages": [
+    12
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5685,
+   "tokensIn": 2341,
+   "tokensOut": 267,
+   "costUsd": 0.001364,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly defines power, gives the formula, explains the unit, and provides a clear example, all in line with the passages and in accessible Kinyarwanda."
+   }
+  },
+  {
+   "id": "B17",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda what Young's modulus means.",
+   "hint": "Young's modulus ni igipimo kigaragaza ukuntu ikintu gikomeye cyangwa cyoroshye gishobora kwaguka iyo gikoreshejwe imbaraga.",
+   "answer": "Young's modulus (igipimo cya Young) ni igipimo cyerekana ubukomere bw'ikintu, cyane cyane insinga cyangwa umugozi, iyo ugerageje kuwukata cyangwa kuwukomeza. Iyo dufite umugozi ufite uburebure bwa mbere L, ubuso A, tukawukomeza dukoresheje imbaraga F, umugozi ugenda wongera uburebure ku rugero e. Young's modulus ibarwa nka E = (F × L) / (A × e). Ibi bivuga ko Young's modulus ari igipimo cy'ukuntu umugozi uhanganye n'imbaraga zo kuwukomeza. Iyo Young's modulus ari nini, bivuze ko umugozi ukomeye cyane, utagororotse cyane, nko ku byuma (steel). Iyo iri ntoya, nk'ibikoresho byoroshye nka rubber, bivuze ko byoroshye kwaguka. Ni ingenzi mu kumenya imiterere y'ibikoresho mu gukora ibintu bitandukanye.",
+   "pages": [
+    20
+   ],
+   "in_book": true,
+   "keyCoverage": 0,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 7432,
+   "tokensIn": 1257,
+   "tokensOut": 327,
+   "costUsd": 0.001026,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly defines Young's modulus, gives the formula, explains its meaning, and relates it to material properties, all in clear Kinyarwanda suitable for a secondary student."
+   }
+  },
+  {
+   "id": "B18",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda what free fall is.",
+   "hint": "Ni ikihe kintu gikora ku kintu kiri mu kugwa ku butaka nta kindi kibuza kugenda?",
+   "answer": "Mu kinyarwanda, kugwa ku butaka nta kindi kibuza kugenda (free fall) ni igihe ikintu kigwa gusa kubera imbaraga za rukurura (gravity) z'isi, nta kirwanya nk'umuyaga cyangwa ikindi kintu kibangamira kugenda kwacyo. Ibi bivuze ko ikintu cyose kirekuwe kigwa gifite umuvuduko wihuta ungana na 9.8 m/s² kigana hasi. Urugero, iyo urekeye ikibuye ku kiraro, kigwa kigana amazi hasi ku muvuduko wihuta wa 9.8 m/s², kandi intera kigera ku butaka cyangwa amazi gishobora kubarwa na formule $s = \\frac{1}{2}gt^2$. Ibi bituma ibintu byose bigwa ku butaka bifite umuvuduko wihuta ungana, hatitawe ku bunini cyangwa uburemere bwabyo.",
+   "pages": [
+    6
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 6852,
+   "tokensIn": 2234,
+   "tokensOut": 316,
+   "costUsd": 0.001399,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly defines free fall in Kinyarwanda, explains gravity as the only force, gives correct value for g, and provides a relevant example and formula. All points are grounded in the passages and clearly explained for a 16-year-old."
+   }
+  },
+  {
+   "id": "B20",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda what specific heat capacity is.",
+   "hint": "Ni ikihe gice cy'ubushyuhe (temperature) kigira ingaruka ku bushyuhe bw'ikintu runaka?",
+   "answer": "Specific heat capacity (ubushobozi bwihariye bwo gufata ubushyuhe) ni ingano y'ingufu (heat energy) ikenewe kugira ngo ubushyuhe (temperature) bw'ikintu cy'uburemere bwa 1 kg buzamuke ku gipimo cya 1 kelvin (K). Ibi bivuze ko ibintu bifite specific heat capacity nini, nka amazi (water) bifata igihe kinini kugira ngo byongere ubushyuhe cyangwa bugabanuke. Formula ikoreshwa ni $Q = mc\\,\\Delta\\theta$, aho $Q$ ari ubushyuhe butanzwe mu joules, $m$ ari uburemere mu kg, $c$ ni specific heat capacity mu joules kuri kg na kelvin, naho $\\Delta\\theta$ ni impinduka y'ubushyuhe mu kelvin. Urugero, amazi afite specific heat capacity ya 4200 J/kg K, bivuze ko kugira ngo 1 kg y'amazi izamure ubushyuhe bwa 1 K, bisaba 4200 joules z'ingufu.",
+   "pages": [
+    17
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 6793,
+   "tokensIn": 2359,
+   "tokensOut": 322,
+   "costUsd": 0.001459,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly defines specific heat capacity, uses the formula, gives a clear example, and is fully grounded in the passage. The explanation is clear and step-by-step, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "B19",
+   "set": "bilingual",
+   "model": "openai:gpt-4.1-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda Coulomb's law.",
+   "hint": "Ni iyihe formule ikoreshwa mu kubara imbaraga (force) hagati y'utunyangingo tubiri tw'amashanyarazi?",
+   "answer": "Itegeko rya Coulomb rivuga ko imbaraga (force) hagati y'utunyangingo tubiri tw'amashanyarazi (charges) ari ingana n'ibyo tunyangingo byombi byikubye hamwe, hanyuma bigatandukanywa n'igice cy'uburebure (distance) hagati yabyo cyazamutse kabiri (square). Formule ni $F = \\frac{k Q_1 Q_2}{r^2}$ aho $k$ ari igipimo gihoraho cya Coulomb kingana na $9.0 \\times 10^9$ N m² C⁻², $Q_1$ na $Q_2$ ni ubwinshi bw'amashanyarazi (charges), naho $r$ ni intera iri hagati y'utunyangingo. Iyi mbaraga ishobora kuba iy'ukuvuguruzanya (repulsive) cyangwa iy'ukwiyegeranya (attractive) bitewe n'ubwoko bw'utunyangingo. Urugero, utunyangingo dufite amashanyarazi atandukanye (+ na -) birakurura, naho dufite amashanyarazi amwe (+ na + cyangwa - na -) birarwanya.",
+   "pages": [
+    22
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 7819,
+   "tokensIn": 1763,
+   "tokensOut": 369,
+   "costUsd": 0.001296,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly explains Coulomb's law in Kinyarwanda, gives the formula, defines variables, and discusses attraction/repulsion, all grounded in the passage and clearly explained for a secondary student."
+   }
+  },
+  {
+   "id": "Q02",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "What are the dimensions of force?",
+   "hint": "What is the formula for force?",
+   "answer": "The dimension of force can be found using the formula for force, which is $F = ma$, where $m$ is mass and $a$ is acceleration. The dimension of mass is [M] and the dimension of acceleration is [LT⁻²]. Therefore, the dimension of force is:\n\n$$[F] = [M][LT^{-2}] = [MLT^{-2}]$$\n\nSo, the dimensions of force are [MLT⁻²].",
+   "pages": [
+    2
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2049,
+   "tokensIn": 2347,
+   "tokensOut": 140,
+   "costUsd": 0.000436,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly uses the formula for force, identifies the dimensions of mass and acceleration, and combines them step-by-step to reach the correct result, all supported by the passage."
+   }
+  },
+  {
+   "id": "Q01",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "What is the difference between a base quantity and a derived quantity? Give one example of each.",
+   "hint": "What are the definitions of base quantities and derived quantities?",
+   "answer": "A **base quantity** is a fundamental property that can be measured directly, like length, mass, or time. For example, length is a base quantity with the unit metre (m). \n\nA **derived quantity** is obtained by combining base quantities through multiplication or division. An example of a derived quantity is velocity, which is calculated by dividing length by time. Its unit is metres per second (m/s). \n\nSo, base quantities are the building blocks of measurements, while derived quantities are formed from these building blocks.",
+   "pages": [
+    1,
+    2
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2313,
+   "tokensIn": 2453,
+   "tokensOut": 156,
+   "costUsd": 0.000462,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly defines both base and derived quantities, gives accurate examples from the passage, and explains the difference clearly and step-by-step for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q03",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "How can dimensional analysis check if the equation v^2 = u^2 + 2as is correct?",
+   "hint": "What are the dimensions of each term in the equation?",
+   "answer": "To check if the equation $v^2 = u^2 + 2as$ is correct using dimensional analysis, we need to find the dimensions of each term. The dimensions of velocity $v$ are [LT⁻¹], so $v^2$ has dimensions [L²T⁻²]. The initial velocity $u$ also has dimensions [LT⁻¹], so $u^2$ has the same dimensions [L²T⁻²]. Now, for the term $2as$: acceleration $a$ has dimensions [LT⁻²] and distance $s$ has dimensions [L]. Therefore, $2as$ has dimensions [LT⁻²] × [L] = [L²T⁻²]. Since all terms have the same dimensions [L²T⁻²], the equation is dimensionally consistent and thus correct.",
+   "pages": [
+    2,
+    5
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3022,
+   "tokensIn": 2514,
+   "tokensOut": 234,
+   "costUsd": 0.000517,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly finds the dimensions of each term, matches them to the passage, and explains the reasoning step by step, as expected for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q04",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "A rectangle is (5.0 ± 0.1) cm long and (2.0 ± 0.1) cm wide. What is its area with the error?",
+   "hint": "What formula do you use to calculate the area of a rectangle?",
+   "answer": "To find the area of the rectangle, use the formula: \n$$A = l \times w$$ \nHere, the length $l = 5.0$ cm and the width $w = 2.0$ cm. So, \n$$A = 5.0 \times 2.0 = 10.0 \text{ cm}^2.$$ \nNext, we need to calculate the error. The absolute error in length is $0.1$ cm and in width is also $0.1$ cm. Using the formula for relative error in multiplication: \n$$\text{Relative error} = \\frac{0.1}{5.0} + \\frac{0.1}{2.0} = 0.02 + 0.05 = 0.07.$$ \nNow, multiply this relative error by the area: \n$$\text{Error in area} = 0.07 \times 10.0 = 0.7 \text{ cm}^2.$$ \nThus, the area with error is $A = (10.0 \text{ ± } 0.7) \text{ cm}^2$.",
+   "pages": [
+    3
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3649,
+   "tokensIn": 2522,
+   "tokensOut": 302,
+   "costUsd": 0.000559,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly applies the area formula, uses the correct error propagation method for multiplication, and presents the result clearly with all steps shown, matching the textbook example."
+   }
+  },
+  {
+   "id": "Q06",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "What is the difference between distance and displacement?",
+   "hint": "Think about how distance and displacement are defined in terms of path and direction.",
+   "answer": "Distance is the total length of the path travelled, and it is a scalar quantity, meaning it only has magnitude (like 400 m). Displacement, on the other hand, is the straight-line distance from the starting point to the final point, including direction. It is a vector quantity (like 200 m east). For example, if you walk 300 m east and then 100 m west, your distance is 400 m, but your displacement is 200 m east because you ended up 200 m away from your starting point in that direction.",
+   "pages": [
+    4
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2327,
+   "tokensIn": 1715,
+   "tokensOut": 170,
+   "costUsd": 0.000359,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly and completely explains the difference, uses definitions and the example from the passage, and is clear and step-by-step for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q05",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "What is the difference between a systematic error and a random error?",
+   "hint": "What causes each type of error?",
+   "answer": "A **systematic error** is caused by a fault in the instrument or method used for measurement. This type of error always occurs in the same direction, meaning it consistently affects the measurements in a predictable way. For example, if a ruler has a zero error, all measurements will be slightly off by the same amount. \n\nOn the other hand, a **random error** is caused by unpredictable variations. This means that the error can vary from one measurement to another, making it less consistent. An example is the reaction time when using a stopwatch, which can change each time you start or stop the timer. \n\nTo reduce systematic errors, you can calibrate instruments, while random errors can be minimized by repeating measurements and taking the average.",
+   "pages": [
+    3
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2441,
+   "tokensIn": 2491,
+   "tokensOut": 193,
+   "costUsd": 0.000489,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly explains both types of errors, gives causes and examples directly from the passage, and clearly describes how to reduce each. The explanation is clear and step-by-step, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q07",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "A minibus starts from rest and accelerates at 2 m/s² for 5 s. What is its final velocity?",
+   "hint": "Use the equation $v = u + at$ to find the final velocity.",
+   "answer": "To find the final velocity, we use the equation $v = u + at$. Here, the initial velocity $u = 0$ m/s (since it starts from rest), the acceleration $a = 2$ m/s², and the time $t = 5$ s. Now, substitute the values into the equation:\nv = 0 + (2 \text{ m/s}²) \times (5 \text{ s}) = 10 \text{ m/s}.\nSo, the final velocity of the minibus is 10 m/s.",
+   "pages": [
+    5
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2543,
+   "tokensIn": 1577,
+   "tokensOut": 168,
+   "costUsd": 0.000337,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct equation, substitutes values correctly, and explains each step clearly, matching the passage and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q08",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "What does the area under a velocity-time graph represent?",
+   "hint": "What does the area under the velocity-time graph give according to the table?",
+   "answer": "The area under a velocity-time graph represents the displacement. Displacement is the total change in position of an object over a period of time. You can think of it as the total distance covered in a specific direction. For example, if a car moves at different speeds, the area under the graph shows how far it has traveled during that time. Remember, displacement takes into account the direction of movement, unlike distance which is just the total path length.",
+   "pages": [
+    6
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2177,
+   "tokensIn": 1583,
+   "tokensOut": 138,
+   "costUsd": 0.00032,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer is correct, fully supported by the passage table, and clearly explains the concept with an example and distinction between displacement and distance."
+   }
+  },
+  {
+   "id": "Q10",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "Is the acceleration zero at the highest point when a ball is thrown upwards?",
+   "hint": "What happens to the velocity and acceleration of the ball at the highest point?",
+   "answer": "At the highest point of its path, the velocity of the ball is zero, but the acceleration is not zero. The acceleration due to gravity, $g$, is still acting downwards at approximately $9.8$ m s⁻². This means that even though the ball stops moving up for a moment, it is still being pulled down by gravity. So, the acceleration remains $g$ downwards, not zero.",
+   "pages": [
+    6
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2003,
+   "tokensIn": 1822,
+   "tokensOut": 145,
+   "costUsd": 0.00036,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly states that acceleration is not zero at the highest point and explains why, referencing gravity. It is fully supported by the passage and clearly explained for a secondary student."
+   }
+  },
+  {
+   "id": "Q11",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "State Newton's first law of motion and explain inertia.",
+   "hint": "What does Newton's first law say about the motion of a body?",
+   "answer": "Newton's first law states that a body remains at rest or continues to move with uniform velocity in a straight line unless acted upon by a resultant external force. This means that if nothing pushes or pulls on an object, it will not change its motion. \n\nInertia is the property of an object that makes it resist changes in its motion. The greater the mass of an object, the greater its inertia. For example, when a bus suddenly stops, passengers lurch forward because their bodies want to keep moving due to inertia. Seat belts help to hold them back and prevent injury. \n\nInertia is why it's hard to push a heavy object compared to a light one; the heavy object resists the change in motion more than the lighter one.",
+   "pages": [
+    7
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2753,
+   "tokensIn": 1433,
+   "tokensOut": 204,
+   "costUsd": 0.000337,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly states Newton's first law as in the passage, explains inertia using the definition and examples provided, and gives clear, step-by-step reasoning suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q09",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "A stone is dropped from a bridge and hits the water after 3 s. How high is the bridge? Use g = 9.8 m/s².",
+   "hint": "Use the equation for distance in free fall: $s = \\frac{1}{2}gt^2$.",
+   "answer": "To find the height of the bridge, we can use the formula for distance in free fall: \n\n$$s = \\frac{1}{2}gt^2$$\n\nHere, $g = 9.8$ m/s² (acceleration due to gravity) and $t = 3$ s (time of fall). \n\nNow, plug in the values:\n\n$$s = \\frac{1}{2} \\times 9.8 \\times (3)^2$$\n$$s = \\frac{1}{2} \\times 9.8 \\times 9$$\n$$s = \\frac{1}{2} \\times 88.2$$\n$$s = 44.1 \text{ m}$$\n\nSo, the height of the bridge is 44.1 meters.",
+   "pages": [
+    6
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3823,
+   "tokensIn": 1950,
+   "tokensOut": 241,
+   "costUsd": 0.000437,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula from the passage, substitutes values step-by-step, and explains each stage clearly. The reasoning is complete and fully supported by the provided material."
+   }
+  },
+  {
+   "id": "Q12",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "A resultant force of 600 N acts on a motorcycle and rider of mass 200 kg. What is the acceleration?",
+   "hint": "Use the formula for acceleration from Newton's second law: $a = \\frac{F}{m}$.",
+   "answer": "To find the acceleration, we use Newton's second law, which states that acceleration ($a$) is the resultant force ($F$) divided by the mass ($m$). Here, the resultant force is 600 N and the mass is 200 kg. So, we calculate: \n\na = \\frac{600 \\, \\text{N}}{200 \\, \\text{kg}} = 3 \\, \\text{m s}^{-2}.\nThis means the motorcycle and rider accelerate at 3 meters per second squared.",
+   "pages": [
+    8
+   ],
+   "in_book": true,
+   "keyCoverage": 0.5,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2512,
+   "tokensIn": 2150,
+   "tokensOut": 168,
+   "costUsd": 0.000423,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly applies Newton's second law, uses the correct formula, substitutes values, and explains the result clearly and step-by-step, matching the passage and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q13",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "Are the weight of a book and the normal reaction of the table a Newton's third law pair?",
+   "hint": "Remember that action and reaction forces act on different bodies.",
+   "answer": "No, the weight of a book and the normal reaction of the table are not a Newton's third law pair. This is because both forces act on the same object, which is the book. The weight of the book is the gravitational pull from the Earth, while the normal reaction is the support force from the table. According to Newton's third law, action and reaction forces must act on different bodies. The third-law partner of the book's weight is actually the gravitational pull of the book on the Earth.",
+   "pages": [
+    8
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2193,
+   "tokensIn": 1443,
+   "tokensOut": 159,
+   "costUsd": 0.000312,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is physically correct, fully grounded in the passages, and clearly explains the reasoning step-by-step, referencing the requirement that third-law pairs act on different bodies and giving the correct third-law partner."
+   }
+  },
+  {
+   "id": "Q15",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "Why do airbags reduce injuries in a car crash?",
+   "hint": "Think about how impulse and force relate to time during a collision.",
+   "answer": "",
+   "pages": [],
+   "in_book": false,
+   "keyCoverage": 1,
+   "citationOk": false,
+   "languageOk": true,
+   "latencyMs": 1317,
+   "tokensIn": 2106,
+   "tokensOut": 52,
+   "costUsd": 0.000347,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer should explain that airbags increase the time over which the momentum of the person changes (impulse), which reduces the force experienced, as supported by the passages. The hint is clear and guides the student to connect impulse, force, and time, and the reasoning should be step-by-step and age-appropriate."
+   }
+  },
+  {
+   "id": "Q16",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "Is work done when you carry a jerrycan horizontally at constant height?",
+   "hint": "Consider the direction of the force and the displacement of the jerrycan.",
+   "answer": "No work is done when carrying a jerrycan horizontally at constant height. The lifting force acts vertically, while the displacement is horizontal. Since the angle $\theta$ between the force and the displacement is 90°, the formula for work done, $W = Fd\text{cos}(\theta)$, gives $W = Fd\text{cos}(90°) = 0$. Thus, no work is done against gravity in this situation.",
+   "pages": [
+    10
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2310,
+   "tokensIn": 1731,
+   "tokensOut": 160,
+   "costUsd": 0.000356,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is physically correct, fully supported by the passage, and clearly explains the reasoning step-by-step for a secondary student."
+   }
+  },
+  {
+   "id": "Q14",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "A 2 kg trolley moving at 3 m/s hits a stationary 1 kg trolley and they stick together. What is their common velocity?",
+   "hint": "Use the conservation of momentum formula: $m_1u_1 + m_2u_2 = (m_1 + m_2)v$",
+   "answer": "To find the common velocity after the collision, we apply the conservation of momentum. The total momentum before the collision is the sum of the momentum of both trolleys. For the 2 kg trolley moving at 3 m/s, its momentum is $m_1u_1 = 2 \times 3 = 6$ kg m/s. The stationary trolley has no momentum, so $m_2u_2 = 1 \times 0 = 0$ kg m/s. The total momentum before the collision is $6 + 0 = 6$ kg m/s. After the collision, the two trolleys stick together, so their combined mass is $m_1 + m_2 = 2 + 1 = 3$ kg. We set the total momentum after the collision equal to the total momentum before: $6 = 3v$. Solving for $v$, we find $v = 2$ m/s.",
+   "pages": [
+    9
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3423,
+   "tokensIn": 1910,
+   "tokensOut": 263,
+   "costUsd": 0.000444,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is fully correct, uses the correct formula from the passage, explains each step clearly, and is appropriate for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q19",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "State the principle of conservation of energy.",
+   "hint": "What does the principle say about energy in an isolated system?",
+   "answer": "The principle of conservation of energy states that energy cannot be created or destroyed; it can only be transformed from one form to another. This means that in an isolated system, the total energy remains constant over time. For example, when a mango falls, its potential energy converts to kinetic energy, but the total energy stays the same.",
+   "pages": [
+    11
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2012,
+   "tokensIn": 1720,
+   "tokensOut": 120,
+   "costUsd": 0.00033,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly states the principle as given in the passage, explains it in the context of an isolated system, and provides a clear example from the passage. The explanation is clear and appropriate for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q17",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "A 0.5 kg mango falls from a branch 5 m high. What is its speed just before it hits the ground?",
+   "hint": "Use the formula for gravitational potential energy and kinetic energy: $mgh = \\frac{1}{2}mv^2$. What happens to the mass in this equation?",
+   "answer": "To find the speed of the mango just before it hits the ground, we can use the principle of conservation of energy. The gravitational potential energy (GPE) at the height is converted into kinetic energy (KE) just before it hits the ground. The formula is: \n\n1. GPE: $E_p = mgh$, where $m = 0.5$ kg, $g = 9.8$ m/s², and $h = 5$ m. \n2. KE: $E_k = \\frac{1}{2}mv^2$. \n\nSetting GPE equal to KE: \n$0.5 \times 9.8 \times 5 = \\frac{1}{2} \times 0.5 \times v^2$. \nThe mass cancels out, and we find $v = \\sqrt{2gh} = \\sqrt{2 \\times 9.8 \\times 5} \\approx 9.9$ m/s. \nSo, the speed just before hitting the ground is approximately 9.9 m/s.",
+   "pages": [
+    11
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3927,
+   "tokensIn": 1995,
+   "tokensOut": 311,
+   "costUsd": 0.000486,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is physically correct, follows the passage's method, and explains each step clearly for a secondary student."
+   }
+  },
+  {
+   "id": "Q18",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "A pump lifts 600 kg of water through 10 m in 2 minutes using 700 W of electrical power. What is its efficiency?",
+   "hint": "Use the efficiency formula: Efficiency = (useful power output / total power input) × 100%.",
+   "answer": "To find the efficiency of the pump, we first calculate the useful work done. The useful work is given by the formula: \n\n$$\text{Useful work} = mgh$$ \n\nwhere:\n- m = 600 kg (mass of water)\n- g = 9.8 m/s² (acceleration due to gravity)\n- h = 10 m (height lifted)\n\nSo, \n\n$$\text{Useful work} = 600 \times 9.8 \times 10 = 58,800 \text{ J}.$$ \n\nNext, we find the useful power output, which is the work done over time:\n\n$$\text{Useful power} = \frac{58,800 \text{ J}}{120 \text{ s}} = 490 \text{ W}.$$ \n\nNow, we can calculate the efficiency:\n\n$$\text{Efficiency} = \frac{490 \text{ W}}{700 \text{ W}} \times 100\\\\% = 70\\\\%.$$",
+   "pages": [
+    12
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3655,
+   "tokensIn": 1871,
+   "tokensOut": 288,
+   "costUsd": 0.000453,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is fully correct, follows the textbook worked example, and explains each step clearly for a secondary student."
+   }
+  },
+  {
+   "id": "Q20",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "What happens to the gravitational force between two masses if the distance between them doubles?",
+   "hint": "Think about the inverse-square law in Newton's law of universal gravitation.",
+   "answer": "According to Newton's law of universal gravitation, the gravitational force $F$ between two masses is given by the formula $F = \\frac{G m_1 m_2}{r^2}$. This means that the force is inversely proportional to the square of the distance $r$ between the two masses. If the distance doubles (let's say from $r$ to $2r$), we can substitute this into the formula: $F' = \\frac{G m_1 m_2}{(2r)^2} = \\frac{G m_1 m_2}{4r^2}$. This shows that the new force $F'$ is one-fourth of the original force $F$. Therefore, if the distance doubles, the gravitational force becomes four times smaller.",
+   "pages": [
+    13
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2977,
+   "tokensIn": 1934,
+   "tokensOut": 227,
+   "costUsd": 0.000426,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly applies the inverse-square law, uses the formula, substitutes the new distance, and explains the result step-by-step, all grounded in the passage."
+   }
+  },
+  {
+   "id": "Q22",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "What is a geostationary satellite?",
+   "hint": "Think about the orbit and the period of the satellite.",
+   "answer": "A geostationary satellite is a type of satellite that orbits above the equator. It moves in the same direction as the Earth's rotation. This means it takes 24 hours to complete one orbit. Because of this, it appears to stay fixed above one point on the ground. This is useful for things like television and weather satellites, as they can continuously monitor the same area.",
+   "pages": [
+    15
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 1839,
+   "tokensIn": 791,
+   "tokensOut": 134,
+   "costUsd": 0.000199,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly defines a geostationary satellite, describes its orbit, period, and why it appears fixed, all supported by the passage. The explanation is clear and step-by-step, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q21",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "What is the difference between mass and weight?",
+   "hint": "What are the definitions of mass and weight?",
+   "answer": "Mass is the amount of matter in an object, measured in kilograms (kg). It does not change regardless of where the object is located. Weight, on the other hand, is the force exerted by gravity on that mass and is calculated using the formula $W = mg$, where $W$ is weight in newtons (N), $m$ is mass in kg, and $g$ is the gravitational field strength in N kg⁻¹. Weight can change depending on the strength of the gravitational field. For example, an astronaut with a mass of 70 kg weighs 686 N on Earth but only about 113 N on the Moon, where gravity is weaker.",
+   "pages": [
+    14
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2255,
+   "tokensIn": 1725,
+   "tokensOut": 178,
+   "costUsd": 0.000366,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly defines mass and weight, uses the correct formula, units, and gives a clear example from the passage. The explanation is clear and step-by-step, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q23",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "Why is heat not the same thing as temperature?",
+   "hint": "Consider the definitions of heat and temperature in terms of energy and measurement.",
+   "answer": "Heat and temperature are different concepts. Temperature measures how hot or cold something is, related to the average kinetic energy of its particles. It is measured in kelvins (K). Heat, on the other hand, is the energy transferred from a hotter body to a colder one due to a temperature difference. It is measured in joules (J). For example, a bathtub of warm water has more internal energy than a cup of boiling water, even if its temperature is lower. This shows that heat and temperature are not the same thing.",
+   "pages": [
+    16
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2271,
+   "tokensIn": 1754,
+   "tokensOut": 163,
+   "costUsd": 0.000361,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer clearly distinguishes heat and temperature using definitions from the passage, gives correct units, and uses the textbook example to illustrate the difference. The explanation is clear and step-by-step for a secondary student."
+   }
+  },
+  {
+   "id": "Q24",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "How much heat is needed to warm 2 kg of water from 20 °C to 70 °C?",
+   "hint": "Use the formula for heat: $Q = mc \\, \triangle \\theta$.",
+   "answer": "To find the heat needed to warm 2 kg of water from 20 °C to 70 °C, we use the formula $Q = mc \\, \\Delta \\theta$. Here, $m = 2$ kg (mass of water), $c = 4200$ J kg⁻¹ K⁻¹ (specific heat capacity of water), and $\\Delta \\theta = 70 - 20 = 50$ K (temperature change). \n\nNow, plug in the values: \n\n$$Q = 2 \times 4200 \times 50 = 420000 \\, \\text{J}.$$ \n\nSo, the heat needed is 420,000 J, which is also 420 kJ.",
+   "pages": [
+    17
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3796,
+   "tokensIn": 1988,
+   "tokensOut": 208,
+   "costUsd": 0.000423,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula, substitutes values accurately, and explains each step clearly. All information is directly supported by the passage and is appropriate for a secondary-school learner."
+   }
+  },
+  {
+   "id": "Q25",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "Explain the three modes of heat transfer.",
+   "hint": "What are the three modes of heat transfer mentioned in your book?",
+   "answer": "The three modes of heat transfer are conduction, convection, and radiation. \n\n1. **Conduction** happens in solids. When particles vibrate, they pass energy to their neighbors. For example, a metal spoon in hot tea gets hot because heat moves through the spoon by conduction.\n\n2. **Convection** occurs in liquids and gases. Warm fluid expands, becomes less dense, and rises, while cooler fluid sinks. An example is land and sea breezes near Lake Kivu, where warm air rises and cool air moves in.\n\n3. **Radiation** does not need a medium. It transfers energy through electromagnetic waves. A good example is the heat from the Sun reaching the Earth without needing air or water.",
+   "pages": [
+    18
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2542,
+   "tokensIn": 1835,
+   "tokensOut": 196,
+   "costUsd": 0.000393,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly and completely explains all three modes of heat transfer, uses examples from the passage, and presents the information clearly and step-by-step for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q26",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "State Hooke's law.",
+   "hint": "What does Hooke's law say about the relationship between force and extension?",
+   "answer": "Hooke's law states that within the elastic limit, the extension of a spring is directly proportional to the load (force) applied. This means if you double the force, the extension also doubles, as long as the spring is not stretched beyond its limit. The formula for Hooke's law is given as $F = kx$, where $F$ is the force in newtons (N), $x$ is the extension in meters (m), and $k$ is the spring constant in newtons per meter (N m⁻¹). A stiffer spring has a larger spring constant, meaning it requires more force to stretch it the same amount. This law helps us understand how springs behave when forces are applied to them.",
+   "pages": [
+    19
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": false,
+   "latencyMs": 2425,
+   "tokensIn": 1495,
+   "tokensOut": 203,
+   "costUsd": 0.000346,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly states Hooke's law, explains proportionality, gives the formula, defines variables, and relates to spring stiffness, all supported by the passages and explained clearly for a secondary student."
+   }
+  },
+  {
+   "id": "Q27",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "What happens to the stiffness when two identical springs are joined in parallel?",
+   "hint": "What is the formula for the effective spring constant when springs are in parallel?",
+   "answer": "When two identical springs are joined in parallel, the effective spring constant increases. The formula for springs in parallel is $k = k_1 + k_2$. Since both springs are identical, we can say $k_1 = k_2 = k$. Therefore, the effective spring constant becomes $k = k + k = 2k$. This means the system becomes stiffer, allowing it to support more load without stretching as much. So, the stiffness doubles when two identical springs are in parallel.",
+   "pages": [
+    20
+   ],
+   "in_book": true,
+   "keyCoverage": 0.5,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2597,
+   "tokensIn": 1705,
+   "tokensOut": 164,
+   "costUsd": 0.000354,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly uses the formula from the passage, explains the reasoning step-by-step, and clearly states that stiffness doubles. All statements are supported by the provided text and are clearly explained for a secondary student."
+   }
+  },
+  {
+   "id": "Q30",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "A student hears an echo from a cliff 2 s after shouting. How far is the cliff? Speed of sound 343 m/s.",
+   "hint": "Use the formula for distance to the reflecting surface: $d = \\frac{vt}{2}$. What is the time $t$ in this case?",
+   "answer": "To find the distance to the cliff, we use the formula: $d = \\frac{vt}{2}$. Here, $v = 343$ m/s (speed of sound) and $t = 2$ s (time for the echo). First, we calculate the distance: \n\n$$d = \\frac{343 \\times 2}{2} = 343 \\text{ m}.$$ \n\nSo, the cliff is 343 meters away from the student.",
+   "pages": [
+    29
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3030,
+   "tokensIn": 1919,
+   "tokensOut": 180,
+   "costUsd": 0.000396,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula from the passage, substitutes values correctly, and explains each step clearly for a 16-year-old."
+   }
+  },
+  {
+   "id": "B01",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Itegeko rya mbere rya Newton rivuga iki?",
+   "hint": "Itegeko rya mbere rya Newton rivuga ku kintu kitarimo imbaraga (force).",
+   "answer": "Itegeko rya mbere rya Newton, cyangwa se itegeko ry'ubushake (law of inertia), rivuga ko ikintu kiguma mu mwanya (rest) cyangwa kigakomeza kwihuta (move) mu murongo umwe udahindutse, keretse habayeho imbaraga z'inyuma ziriho. Ibi bivuze ko ikintu gifite ingano (mass) nini gifite ubushobozi bwinshi bwo kutihindura mu ngendo zacyo. Urugero, iyo imodoka ikubise umuvuduko (brakes) vuba, abagenzi barahindukira imbere kubera iyi miterere. Ibi bituma tugira akamaro k'ibikoresho nk'imipira y'umutekano (seat belts) mu kurinda ubuzima bw'abagenzi.",
+   "pages": [
+    7
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3940,
+   "tokensIn": 1777,
+   "tokensOut": 243,
+   "costUsd": 0.000412,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly states Newton's first law, explains inertia, gives a relevant example, and uses clear language suitable for a 16-year-old. All points are supported by the passages."
+   }
+  },
+  {
+   "id": "Q29",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "A 6 Ω and a 3 Ω resistor are in parallel across a 12 V battery. What is the total resistance and the total current?",
+   "hint": "Use the formula for total resistance in parallel: $\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2}$.",
+   "answer": "To find the total resistance of the 6 Ω and 3 Ω resistors in parallel, use the formula: \\( \\frac{1}{R} = \\frac{1}{6} + \\frac{1}{3} \\). First, find a common denominator, which is 6. This gives us \\( \\frac{1}{R} = \\frac{1}{6} + \\frac{2}{6} = \\frac{3}{6} \\). So, \\( R = \\frac{6}{3} = 2 \\, \\Omega \\). Now, to find the total current, use Ohm's law: \\( I = \\frac{V}{R} = \\frac{12}{2} = 6 \\, A \\). Therefore, the total resistance is 2 Ω and the total current is 6 A.",
+   "pages": [
+    25
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5657,
+   "tokensIn": 1667,
+   "tokensOut": 252,
+   "costUsd": 0.000401,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly applies the parallel resistance formula, shows step-by-step calculation, and uses Ohm's law for total current. All reasoning is clear and fully supported by the passage."
+   }
+  },
+  {
+   "id": "Q28",
+   "set": "curriculum",
+   "model": "openai:gpt-4o-mini",
+   "lang": "en",
+   "question": "Two charges of +2 µC and -3 µC are 0.3 m apart. What is the force between them?",
+   "hint": "Use Coulomb's law: $F = \\frac{kQ_1Q_2}{r^2}$.",
+   "answer": "To find the force between the charges, we use Coulomb's law: \n$$F = \\frac{kQ_1Q_2}{r^2}$$.\nHere, $k = 9.0 \\times 10^{9} \\text{ N m}^2 \\text{C}^{-2}$, $Q_1 = +2 \\mu C = 2 \\times 10^{-6} C$, $Q_2 = -3 \\mu C = -3 \\times 10^{-6} C$, and $r = 0.3 m$. \nNow, substitute the values:\n$$F = \\frac{9.0 \\times 10^{9} \\times (2 \\times 10^{-6}) \\times (-3 \\times 10^{-6})}{(0.3)^2}$$.\nCalculating this gives:\n$$F = \\frac{9.0 \\times 10^{9} \\times -6 \\times 10^{-12}}{0.09} = -0.6 \\text{ N}$$.\nThe negative sign indicates that the force is attractive.",
+   "pages": [
+    22
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": false,
+   "latencyMs": 6297,
+   "tokensIn": 1921,
+   "tokensOut": 301,
+   "costUsd": 0.000469,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula, substitutes values accurately, explains the meaning of the negative sign, and follows the worked example in the passage. The reasoning is clear and step-by-step."
+   }
+  },
+  {
+   "id": "B02",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Itandukaniro hagati y'uburemere (weight) n'ingano (mass) ni irihe?",
+   "hint": "Irebere ku itandukaniro ry'uburemere n'ingano mu ngingo ivuga ku miterere y'ibintu.",
+   "answer": "Uburemere (weight) ni imbaraga (force) ikorwa n'ubutaka ku kintu, ikaba igizwe n'uburemere $W = mg$, aho $m$ ari ingano (mass) y'ikintu, na $g$ ari imbaraga z'ubutaka (gravitational field strength). Ingano (mass) ni umubare w'ibintu mu kintu, ikaba idahinduka bitewe n'aho kintu kiri. Urugero, umubiri ufite ingano ya 70 kg uzaba ufite uburemere bwa 686 N ku isi, ariko uzaba ufite uburemere bwa 113 N ku kwezi, kuko imbaraga z'ubutaka ku kwezi ari 1.6 N/kg. Ibi bitandukanya uburemere n'ingano mu buryo bukomeye.",
+   "pages": [
+    14
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4419,
+   "tokensIn": 2431,
+   "tokensOut": 260,
+   "costUsd": 0.000521,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer clearly distinguishes mass and weight, uses correct definitions and formula, and gives a relevant example from the passage. Reasoning is step-by-step and well explained for a secondary student."
+   }
+  },
+  {
+   "id": "B03",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Sobanura itegeko rya Hooke.",
+   "hint": "Itegeko rya Hooke rivuga ku miterere y'ibikoresho bikoreshwa mu guhindura uburebure.",
+   "answer": "Itegeko rya Hooke rivuga ko mu gihe cy'ubushobozi (elastic limit), kwiyongera k'igikoresho (spring) biterwa n'imbaraga (force) zishyizweho. Iyi mibanire iragaragazwa n'itegeko: $F = kx$, aho $F$ ari imbaraga (N), $x$ ari kwiyongera (m), na $k$ ari spring constant (N m⁻¹). Igihe imbaraga zishyizweho ziri munsi y'ubushobozi, kwiyongera k'igikoresho ni ukuri ku ngano y'imbaraga. Urugero, niba ufite igikoresho gifite $k = 50$ N m⁻¹, kandi ugashyiraho imbaraga zingana na 1 N, kwiyongera kuzaba 0.02 m.",
+   "pages": [
+    19
+   ],
+   "in_book": true,
+   "keyCoverage": 0.5,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4018,
+   "tokensIn": 1722,
+   "tokensOut": 267,
+   "costUsd": 0.000418,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly explains Hooke's law, gives the formula, defines the terms, and provides a clear example. It is accurate, fully grounded in the passages, and pedagogically clear for a 16-year-old."
+   }
+  },
+  {
+   "id": "B04",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Resistors ebyiri za 6 Ω na 3 Ω zifatanyije mu buryo bwa parallel. Resistance yose ni angahe?",
+   "hint": "Fata formule yerekana uko resistance ikora mu buryo bwa parallel: $\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2}$.",
+   "answer": "Mu buryo bwa parallel, resistance zifatanyijwe zikoreshwa mu formula: $\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2}$. Aha, dufite $R_1 = 6 \text{ Ω}$ na $R_2 = 3 \text{ Ω}$. Bityo, dushyira mu formula: $\frac{1}{R} = \frac{1}{6} + \frac{1}{3}$. Kuri iyi formula, $ \frac{1}{3} = \frac{2}{6}$, bityo: $\frac{1}{R} = \frac{1}{6} + \frac{2}{6} = \frac{3}{6}$. Ibyo bituma $R = \frac{6}{3} = 2 \text{ Ω}$.",
+   "pages": [
+    25
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4712,
+   "tokensIn": 2226,
+   "tokensOut": 299,
+   "costUsd": 0.000513,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula, substitutes values, shows step-by-step calculation, and matches the worked example in the passage. Clear and complete for a secondary student."
+   }
+  },
+  {
+   "id": "B05",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Kuki ubushyuhe (heat) atari kimwe na temperature?",
+   "hint": "Ibyo ni ukuri, ariko ni gute ubushyuhe (heat) n'ubushyuhe (temperature) bitandukanye mu buryo bw'ibipimo?",
+   "answer": "Ubushyuhe (heat) ni ingufu (energy) yoherezwa hagati y'umubiri ushyushye n'uw'ubukonje kubera itandukaniro ry'ubushyuhe (temperature). Ubushyuhe (temperature) ni igipimo cy'ubushyuhe bw'umubiri, gishingiye ku ngufu z'ibice bigize uwo mubiri. Urugero, akabati k'amazi ashyushye gashobora kugira ingufu nyinshi kurusha igikombe cy'amazi ashyushye, nubwo ubushyuhe bw'ayo mazi ari buke. Ibi bituma ubushyuhe n'ubushyuhe bitaba kimwe, kuko ubushyuhe bwerekana ingufu ziri mu bice, mu gihe ubushyuhe bwerekana itandukaniro ry'ubushyuhe hagati y'ibintu.",
+   "pages": [
+    16
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4442,
+   "tokensIn": 2104,
+   "tokensOut": 283,
+   "costUsd": 0.000485,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer clearly distinguishes heat (energy transfer) from temperature (measure of hotness), uses textbook definitions, and gives a relevant example from the passage. The explanation is clear and step-by-step for a 16-year-old."
+   }
+  },
+  {
+   "id": "B06",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Ni ubuhe buryo butatu bwo guhererekanya ubushyuhe?",
+   "hint": "Gerageza kubona uburyo butatu bwo guhererekanya ubushyuhe mu ngingo ya 'Heat transfer'.",
+   "answer": "Hari uburyo butatu bwo guhererekanya ubushyuhe: \n1. **Conduction**: Ubu buryo bukorwa igihe ibice by'ibintu bikoze ku bindi, aho ibice bito byihuta bigahindura imbaraga z'ubushyuhe. Urugero: ikiyiko cy'icyuma gishyizwe mu cyayi gishyushye gishyuha. \n2. **Convection**: Ubu buryo bukorwa mu mazi cyangwa mu mpumuro, aho ibice by'ubushyuhe byiyongera bigatuma bimanuka. Urugero: umuyaga uva ku mazi y'inyanja. \n3. **Radiation**: Ubu buryo bukoresha imiraba y'urumuri, ntibukenera ikindi kintu. Urugero: ubushyuhe buturuka ku izuba bugera ku isi.",
+   "pages": [
+    18
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4322,
+   "tokensIn": 2121,
+   "tokensOut": 273,
+   "costUsd": 0.000482,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly lists and explains all three modes of heat transfer, gives examples from the passage, and uses clear, step-by-step explanations suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "B07",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Umuraba (wave) ni iki?",
+   "hint": "Ibyo umuraba (wave) ari byo, ni ikihe kintu cy'ingenzi gikora umuraba?",
+   "answer": "Umuraba (wave) ni igihinduka (disturbance) gishobora gutwara ingufu (energy) kuva ahantu hamwe ujya ahandi utagendanye n'ibintu (matter). Mu gihe umuraba ugezweho, ibice by'ikintu (medium) biba byikora gusa ku mwanya wa mbere (rest position). Hariho ubwoko bubiri bw'imiraba: umuraba uhuza (transverse wave) n'umuraba uhuza (longitudinal wave). Umuraba uhuza ukora mu buryo bw'ibice by'ibihuru (crests) n'ibice by'ibihuru (troughs), mu gihe umuraba uhuza ukora mu buryo bw'ibice by'ibikurura (compressions) n'ibice by'ibikurura (rarefactions).",
+   "pages": [
+    27
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4009,
+   "tokensIn": 1846,
+   "tokensOut": 252,
+   "costUsd": 0.000428,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly defines a wave, explains energy transfer without matter transfer, describes particle vibration, and distinguishes between transverse and longitudinal waves with correct terminology. The explanation is clear and step-by-step, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "B09",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Itandukaniro hagati ya distance na displacement ni irihe?",
+   "hint": "Irebere ku bisobanuro bya distance na displacement mu gitabo.",
+   "answer": "Itandukaniro rya distance na displacement ni uko distance ari uburebure bwose bw'urugendo rwakozwe, mu gihe displacement ari intera ngufi hagati y'ahantu hatangiriye n'ahantu hageze, mu cyerekezo runaka. Distance ni scalar, bivuze ko igira agaciro gusa, mu gihe displacement ari vector, ifite agaciro n'icyerekezo. Urugero, niba umunyeshuri yanyuze 300 m mu burasirazuba akagaruka 100 m mu burengerazuba, distance ni 400 m, ariko displacement ni 200 m mu burasirazuba.",
+   "pages": [
+    4
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3724,
+   "tokensIn": 2062,
+   "tokensOut": 210,
+   "costUsd": 0.000435,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer clearly explains both concepts, distinguishes scalar/vector, gives a relevant example, and is fully supported by the passage."
+   }
+  },
+  {
+   "id": "B08",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Radiyo ifite frequency ya 100 MHz. Wavelength yayo ni angahe?",
+   "hint": "Shaka ku itegeko ry'ibimenyetso by'imiraba (wave equation).",
+   "answer": "Tugomba gukoresha itegeko ry'imiraba: $v = f\text{λ}$. Aha, $v$ ni umuvuduko w'imiraba, $f$ ni frequency, na $\text{λ}$ ni wavelength. Frequency ya Radiyo ni 100 MHz, bivuze ko $f = 100 \times 10^6 \text{ Hz}$. Umuvuduko w'imiraba ya radiyo ni 3 × 10^8 m/s. Ubu dushobora kubara wavelength: $\text{λ} = \frac{v}{f} = \frac{3 \times 10^8 \text{ m/s}}{100 \times 10^6 \text{ Hz}} = 3 \text{ m}$.",
+   "pages": [
+    28
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4083,
+   "tokensIn": 2224,
+   "tokensOut": 249,
+   "costUsd": 0.000483,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly uses the wave equation, substitutes the correct values, and shows all steps clearly. It is fully supported by the passage and is well explained for a secondary student."
+   }
+  },
+  {
+   "id": "B10",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Ingufu (energy) ntishobora kuremwa cyangwa gusenywa. Sobanura iri hame.",
+   "hint": "Iri hame ryitwa iki mu gitabo?",
+   "answer": "Iri hame ryitwa \"Principle of conservation of energy\". Rivuga ko ingufu (energy) itashobora kuremwa cyangwa gusenywa, ahubwo ishobora gusa guhindurwamo izindi forme. Ibi bisobanura ko mu buryo bwose, ingufu zose ziri mu buryo bumwe cyangwa ubundi zigomba kuba zingana mu buryo bw'ikigereranyo. Urugero, igihe ingufu z'ikinyabiziga zikoreshwa mu kwihuta, zishobora guhinduka mu ngufu z'ubushyuhe mu gihe cy'ubushyuhe bw'ibice by'ikinyabiziga. Ibi bituma tugira umutekano mu mikoreshereze y'ingufu mu isi.  \n\nIbi biterwa n'uko ingufu zose ziri mu buryo bumwe cyangwa ubundi zigomba kuba zingana mu buryo bw'ikigereranyo. \n",
+   "pages": [
+    11
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4665,
+   "tokensIn": 2371,
+   "tokensOut": 271,
+   "costUsd": 0.000518,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 1,
+    "note": "The answer correctly names and explains the principle, gives a relevant example, and is grounded in the passage. However, the explanation is a bit repetitive and could be clearer step-by-step for a 16-year-old."
+   }
+  },
+  {
+   "id": "B11",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Kuki inyubako zikenera umurindankuba (lightning conductor)?",
+   "hint": "Icyo umurindankuba (lightning conductor) ukora ni iki?",
+   "answer": "Inyubako zikenera umurindankuba kugira ngo zikingire abantu n'ibintu ku ngaruka z'inkuba. Umurindankuba utanga inzira ifite ubudahangarwa buke, ikajya mu isi, bigatuma ingufu z'inkuba zidakora ku nyubako. Ibi ni ingenzi mu Rwanda, kuko dufite umubare munini w'inkuba. Umurindankuba ufasha mu kurinda ibikoresho n'abantu, bityo bigatuma inyubako ziba zitekanye mu gihe cy'inkuba.",
+   "pages": [
+    23
+   ],
+   "in_book": true,
+   "keyCoverage": 0.5,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3535,
+   "tokensIn": 1969,
+   "tokensOut": 192,
+   "costUsd": 0.000411,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly explains that a lightning conductor provides a low-resistance path to earth, protecting buildings and people, and relates to Rwanda's high lightning rate. Reasoning is clear and stepwise, with a helpful hint."
+   }
+  },
+  {
+   "id": "B12",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Kuki amazu acomekwa mu buryo bwa parallel?",
+   "hint": "Ibyo biterwa n'uko amashanyarazi akora mu buryo butandukanye mu buryo bwa parallel na series.",
+   "answer": "Amazu acomekwa mu buryo bwa parallel kugira ngo buri gikoresho kibe gifite voltage (potential difference) yuzuye ya 230 V. Ibi bituma buri gikoresho gishobora gukorwaho ku giti cyacyo, kandi niba kimwe mu bikoresho gifite ikibazo, ibindi bikomeza gukora. Mu buryo bwa series, voltage igabanywa ku bikoresho, bigatuma bimwe bishobora kutabona voltage ihagije. Ibi bituma uburyo bwa parallel bukoreshwa cyane mu mazu.",
+   "pages": [
+    25
+   ],
+   "in_book": true,
+   "keyCoverage": 0.5,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4225,
+   "tokensIn": 2063,
+   "tokensOut": 182,
+   "costUsd": 0.000419,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly explains both main reasons (full voltage and independent operation), refers to series for contrast, and is clear and stepwise for a secondary student. All points are supported by the passage."
+   }
+  },
+  {
+   "id": "B13",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Icyogajuru cya geostationary ni iki?",
+   "hint": "Icyogajuru cya geostationary gifite ibiranga bimeze gute?",
+   "answer": "Icyogajuru (satellite) cya geostationary ni icyogajuru kizunguruka hejuru y'ikibuga cy'isi, mu cyerekezo kimwe n'uko isi ikora, kikaba gifite igihe cy'ukwezi (period) kingana n'amasaha 24. Ibi bituma kigaragara mu mwanya umwe ku isi. Icyogajuru cya geostationary gikoreshwa mu bikorwa nka televiziyo no gukurikirana ikirere. Ibi bituma abantu babona amakuru y'ikirere n'ibikorwa bya televiziyo bitabaye ngombwa ko bahindura imiyoboro.",
+   "pages": [
+    15
+   ],
+   "in_book": true,
+   "keyCoverage": 0.5,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4995,
+   "tokensIn": 1140,
+   "tokensOut": 232,
+   "costUsd": 0.00031,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly defines a geostationary satellite, describes its orbit, period, and practical uses, all supported by the passage. The explanation is clear and step-by-step, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "B14",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Ikosa rya systematic ritandukaniye he n'irya random?",
+   "hint": "Wibuke ko ikosa (error) ari itandukaniro hagati y'agaciro kapimwe n'agaciro nyakuri. Ni iki gituma ikosa rya systematic rihora mu cyerekezo kimwe?",
+   "answer": "Ikosa rya systematic ni ikosa riterwa n'ibikoresho cyangwa uburyo bikoreshwa, kandi rihora mu cyerekezo kimwe. Urugero, niba igikoresho gifite zero error, bizatuma ibipimo byose biba hasi cyangwa hejuru y'agaciro nyakuri. Ku rundi ruhande, ikosa rya random ni ikosa ritateganijwe, rishobora kuba mu cyerekezo kimwe cyangwa mu kindi, kandi riterwa n'ibintu bitandukanye, nko gutinda mu gusoma igihe ukoresha stopwatch. Ibi bituma ibipimo bitandukanye mu buryo butunguranye. Icyo wakora kugira ngo ugabanye ikosa rya systematic ni ugukosora ibikoresho, mu gihe ikosa rya random rigabanywa no gusubiramo ibipimo no gufata ubusanzwe (mean).",
+   "pages": [
+    3
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4509,
+   "tokensIn": 2840,
+   "tokensOut": 284,
+   "costUsd": 0.000596,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer clearly distinguishes systematic and random errors, gives causes, examples, and reduction methods, all supported by the passage and explained step-by-step."
+   }
+  },
+  {
+   "id": "B15",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda: what is momentum and how is it calculated?",
+   "hint": "Icyo momentum ari cyo ni iki?",
+   "answer": "Momentum ni igipimo cy'ubushobozi bw'umubiri bwo gukomeza kugenda mu murongo. Icyo gipimo gishobora kubarwa hakoreshejwe formule: $p = mv$, aho $p$ ari momentum, $m$ ari ingano (mass) y'umubiri, na $v$ ari umuvuduko (velocity) w'umubiri. Urugero, niba ufite umubiri ufite ingano ya 2 kg kandi ukora ku muvuduko wa 3 m s⁻¹, momentum yayo izaba: $p = 2 \times 3 = 6$ kg m s⁻¹. Ibi bivuze ko umubiri ufite momentum ya 6 kg m s⁻¹.",
+   "pages": [
+    8
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4199,
+   "tokensIn": 1302,
+   "tokensOut": 212,
+   "costUsd": 0.000322,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly defines momentum, gives the correct formula, and provides a clear example, all supported by the passages. The explanation is clear and step-by-step, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "B16",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda: what is power and what is its unit?",
+   "hint": "Icyo ushaka kumenya ni uko imbaraga (power) zigaragazwa n'ikigereranyo cy'akazi (work) gakozwe mu gihe runaka (time).",
+   "answer": "Imbaraga (power) ni igipimo cy'ukuntu akazi (work) gakozwe cyangwa ingufu (energy) zoherezwa mu gihe runaka. Icyo gipimo gikoreshwa mu kugaragaza uko akazi gakozwe mu gihe gito. Umubare w'imbaraga ubarwa ukoresheje iyi formula: $P = \\frac{W}{t}$ cyangwa $P = \\frac{E}{t}$, aho $W$ ari akazi, $E$ ari ingufu, na $t$ ari igihe. Unit y'imbaraga ni **watt (W)**, aho 1 W = 1 J s⁻¹. Ibi bivuze ko imbaraga 1 W zikoreshwa igihe akazi 1 J gakozwe mu gihe cy'1 s.",
+   "pages": [
+    12
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4878,
+   "tokensIn": 2341,
+   "tokensOut": 268,
+   "costUsd": 0.000512,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly defines power, gives the formula, explains the unit, and relates it to the passage. The explanation is clear and step-by-step, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "B17",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda what Young's modulus means.",
+   "hint": "Iyi ni formule ikora ku mbaraga (force) n'uburebure (length).",
+   "answer": "Young's modulus (E) ni igipimo cyerekana uburyo ikintu cyihanganira imbaraga (stress) n'ukuntu cyihindura (strain) mu gihe cyakoreshejwe imbaraga. Iyi formule ikubiyemo: $E = \\dfrac{\\text{stress}}{\\text{strain}} = \\dfrac{FL}{Ae}$, aho $F$ ari imbaraga, $L$ ni uburebure bw'icyuma, $A$ ni ubuso bw'icyuma, na $e$ ni ukugenda kwiyongera (extension). Young's modulus ituma tumenya niba ikintu gishobora kwihanganira imbaraga nyinshi cyangwa niba gishobora kwangirika vuba. Ibyuma bifite Young's modulus nini nka steel birashobora kwihanganira imbaraga nyinshi, mu gihe ibindi nka rubber bifite Young's modulus ntoya.  \n",
+   "pages": [
+    20
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4364,
+   "tokensIn": 1257,
+   "tokensOut": 275,
+   "costUsd": 0.000354,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly defines Young's modulus, gives the formula, explains variables, and relates to material properties, all in clear Kinyarwanda with a helpful hint."
+   }
+  },
+  {
+   "id": "B19",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda Coulomb's law.",
+   "hint": "Coulomb's law ivuga ku mbaraga (force) ziri hagati y'imbaraga ebyiri z'ibintu bifite amashanyarazi (charges).",
+   "answer": "Coulomb's law ivuga ko imbaraga (force) ziri hagati y'imbaraga ebyiri z'ibintu bifite amashanyarazi (charges) ziri mu buryo bw'ubusumbane. Izi mbaraga ziri mu rugero rw'ibikorwa by'imbaraga z'ibintu, kandi ziri mu rugero rw'igipimo cy'intera (distance) hagati y'ibyo bintu. Iyi niyo formula: \n$$F = \\frac{k Q_1 Q_2}{r^2}$$ \nAha, $F$ ni imbaraga, $Q_1$ na $Q_2$ ni amashanyarazi y'ibintu bibiri, $r$ ni intera hagati yabo, na $k$ ni ikintu cyihariye cy'ibintu bifite amashanyarazi. Iyi formula igaragaza ko imbaraga ziri hagati y'ibintu zishobora kuba zifatika cyangwa zishobora kwirinda, bitewe n'ubwoko bw'amashanyarazi.",
+   "pages": [
+    22
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5224,
+   "tokensIn": 1763,
+   "tokensOut": 312,
+   "costUsd": 0.000452,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly explains Coulomb's law in Kinyarwanda, gives the formula, defines variables, and mentions the force can be attractive or repulsive, all supported by the passage and clearly explained."
+   }
+  },
+  {
+   "id": "B18",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda what free fall is.",
+   "hint": "Ibyo bintu bigenda bigwa mu buryo bwihuse bitewe n'uburemere (gravity).",
+   "answer": "Guhita bigwa (free fall) ni igihe ikintu kigwa gusa kubera uburemere (gravity), hatitawe ku mbaraga z'ikirere. Mu gihe ikintu kigeze ku butaka bw'isi, gifite kwihuta (acceleration) imwe ya $g \text{ (9.8 m s}^{-2})$ igana hasi. Ibi bivuze ko ibintu byose bigwa hafi y'isi bifite kwihuta kumwe, hatitawe ku bunini cyangwa uburemere bwabyo. Urugero, niba ibuye rigwa ku mazi nyuma y'amasegonda 3, uburebure bw'ikibuga (height) buba $s = \tfrac{1}{2}gt^2$, bityo ikibuga kiba kingana na 44.1 m. Icyitonderwa: mu gihe ikintu kigeze ku rwego rwo hejuru, umuvuduko (velocity) uba zero ariko kwihuta (acceleration) komeza kuba $g$ hasi, ntabwo ari zero.",
+   "pages": [
+    6
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5476,
+   "tokensIn": 2234,
+   "tokensOut": 300,
+   "costUsd": 0.000515,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly defines free fall, gives the correct value and direction of acceleration, explains independence from mass, provides a relevant example, and clarifies a common misconception, all in clear Kinyarwanda with step-by-step reasoning."
+   }
+  },
+  {
+   "id": "B20",
+   "set": "bilingual",
+   "model": "openai:gpt-4o-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda what specific heat capacity is.",
+   "hint": "Icyo ushaka kumenya ni ubushobozi bw'ubushyuhe (specific heat capacity) bw'ikintu.",
+   "answer": "Ubushobozi bw'ubushyuhe (specific heat capacity) ni ingano y'ubushyuhe (heat) ikenewe kugirango ubushyuhe bw'ikintu bumurweho 1 kg bwiyongereho 1 K. Ibi bisobanuye ko niba dufite amazi, kugira ngo dushyushye 1 kg y'amazi ku gipimo cya 1 K, dukenera 4200 J. Ibi bituma amazi abasha gushyushya no gukonja buhoro, bityo akabasha gukoreshwa mu mashini y'imodoka. Ibi ni ingenzi mu kumva uburyo ubushyuhe butambuka mu bintu bitandukanye.",
+   "pages": [
+    17
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 4473,
+   "tokensIn": 2359,
+   "tokensOut": 230,
+   "costUsd": 0.000492,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly defines specific heat capacity in Kinyarwanda, gives a clear example with water, and relates it to practical uses, all grounded in the passage and explained step-by-step."
+   }
+  },
+  {
+   "id": "Q02",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "What are the dimensions of force?",
+   "hint": "Use the defining equation for force $F=ma$ and the dimensions of mass and acceleration.",
+   "answer": "From the passages, force is defined by Newton’s second law $F=ma$ (page 7). Mass has dimension [M] (page 1). Acceleration has dimensions [LT⁻²] since $a=\u0003\\Delta v/ t$ and velocity is [LT⁻¹] (page 2). Multiply: [M] × [LT⁻²] = [MLT⁻²]. So the dimensions of force are [MLT⁻²], and the SI unit is the newton (N) (page 7 and page 2).",
+   "pages": [
+    7,
+    2,
+    1
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3072,
+   "tokensIn": 2346,
+   "tokensOut": 214,
+   "costUsd": 0.001014,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly uses the defining equation, shows step-by-step reasoning, and all statements are supported by the passages. Clear and complete for a secondary student."
+   }
+  },
+  {
+   "id": "Q01",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "What is the difference between a base quantity and a derived quantity? Give one example of each.",
+   "hint": "Think: base quantities are the fundamental measurements defined by SI; derived quantities are made from base quantities by multiplication or division.",
+   "answer": "A base (fundamental) quantity is one defined independently in the SI system. It cannot be formed from other quantities. Example: length $l$ with unit metre (m) and dimension [L].\n\nA derived quantity is made by combining base quantities using multiplication or division. Its unit and dimension follow from that combination. Example: velocity $v$, defined as $v = \\dfrac{d}{t}$, has unit m s⁻¹ and dimension [LT⁻¹]. (Both definitions and examples are in the book.)",
+   "pages": [
+    1,
+    2
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3102,
+   "tokensIn": 2452,
+   "tokensOut": 198,
+   "costUsd": 0.001009,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer clearly distinguishes base and derived quantities, gives correct examples, and follows the textbook. The explanation is clear and step-by-step, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q03",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "How can dimensional analysis check if the equation v^2 = u^2 + 2as is correct?",
+   "hint": "Use the dimensions of each term and check they are the same (homogeneity).",
+   "answer": "We write dimensions of each term in the equation $v^2 = u^2 + 2as$. Velocity has dimensions [LT⁻¹]. Squaring velocity gives $v^2$ and $u^2$ dimensions [L²T⁻²]. For the term $2as$: the constant 2 is dimensionless, acceleration $a$ has dimensions [LT⁻²] and displacement $s$ has dimensions [L]. Multiplying gives [LT⁻²]×[L] = [L²T⁻²]. All three terms have dimensions [L²T⁻²], so the equation is dimensionally consistent and passes the homogeneity check.",
+   "pages": [
+    2
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3123,
+   "tokensIn": 2513,
+   "tokensOut": 213,
+   "costUsd": 0.001054,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly applies dimensional analysis, matches all terms to the passage, and explains each step clearly for a secondary student."
+   }
+  },
+  {
+   "id": "Q04",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "A rectangle is (5.0 ± 0.1) cm long and (2.0 ± 0.1) cm wide. What is its area with the error?",
+   "hint": "Use the rule for product errors: for Z = AB, relative error is ΔZ/Z = ΔA/A + ΔB/B.",
+   "answer": "Length L = (5.0 ± 0.1) cm and width W = (2.0 ± 0.1) cm. Area A = L × W = 5.0 × 2.0 = 10.0 cm². Relative error: ΔA/A = ΔL/L + ΔW/W = 0.1/5.0 + 0.1/2.0 = 0.02 + 0.05 = 0.07. Absolute error: ΔA = 0.07 × 10.0 = 0.7 cm². Result: A = (10.0 ± 0.7) cm².",
+   "pages": [
+    3
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3462,
+   "tokensIn": 2521,
+   "tokensOut": 238,
+   "costUsd": 0.001106,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is fully correct, follows the passage's worked example, uses the correct formula, and explains each step clearly for a secondary student."
+   }
+  },
+  {
+   "id": "Q06",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "What is the difference between distance and displacement?",
+   "hint": "Think: is direction important? Which one needs direction as well as size?",
+   "answer": "Distance is the total length of the path travelled. It is a scalar — it has only magnitude (for example, 400 m). Displacement is the straight-line distance from the starting point to the final point in a given direction. It is a vector — it has both magnitude and direction (for example, 200 m east). So distance tells how much ground was covered; displacement tells how far and in which direction you are from the start. (From Unit 2.1, pages 4.)",
+   "pages": [
+    4
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2724,
+   "tokensIn": 1714,
+   "tokensOut": 181,
+   "costUsd": 0.00079,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is accurate, fully grounded in the passage, and clearly explains the difference with examples and reference to direction and vector/scalar nature, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q08",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "What does the area under a velocity-time graph represent?",
+   "hint": "Look at the table in Unit 2: motion graphs that links graph type with meaning of area under the graph.",
+   "answer": "From the book (Unit 2: Motion graphs), the area under a velocity–time graph gives the displacement. In words: if you calculate the area between the velocity–time curve and the time axis for a time interval, you obtain how far and in what direction the object has moved (displacement) during that time. For example, a rectangle area equals velocity × time, with units m s⁻¹ × s = m, which is displacement.",
+   "pages": [
+    6
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2765,
+   "tokensIn": 1582,
+   "tokensOut": 193,
+   "costUsd": 0.000781,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is physically correct, fully supported by the passage (table and explanation), and gives a clear, step-by-step reasoning suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q05",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "What is the difference between a systematic error and a random error?",
+   "hint": "Think about whether the error always has the same sign and cause, or if it changes unpredictably each time you measure.",
+   "answer": "A systematic error comes from a faulty instrument or method and always shifts the measured value in the same direction. Example: a zero error on a vernier caliper gives readings that are always too large or always too small. You reduce it by calibrating instruments or correcting the zero error. A random error is an unpredictable variation that changes from one reading to another. Example: reaction time when using a stopwatch. You reduce random error by repeating measurements and taking the mean. (Source: Measurement errors table and text.)",
+   "pages": [
+    3
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3640,
+   "tokensIn": 2490,
+   "tokensOut": 183,
+   "costUsd": 0.000989,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer clearly distinguishes systematic and random errors, gives textbook examples, and explains how to reduce each, all supported by the passage. The explanation is clear and step-by-step, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q07",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "A minibus starts from rest and accelerates at 2 m/s² for 5 s. What is its final velocity?",
+   "hint": "Use the equation $v = u + at$ with $u=0$, $a=2\\ \\text{m s}^{-2}$ and $t=5\\ \\text{s}$.",
+   "answer": "Given the minibus starts from rest so initial velocity $u=0$. Using $v = u + at$: substitute $u=0$, $a=2\\ \\mathrm{m\\,s^{-2}}$, $t=5\\ \\mathrm{s}$. Then $v = 0 + 2\\times5 = 10\\ \\mathrm{m\\,s^{-1}}$. The final velocity is 10 m s⁻¹.",
+   "pages": [
+    5
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2601,
+   "tokensIn": 1576,
+   "tokensOut": 205,
+   "costUsd": 0.000804,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is fully correct, uses the correct equation, substitutes values clearly, and explains each step. All reasoning is supported by the passage and is clear for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q09",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "A stone is dropped from a bridge and hits the water after 3 s. How high is the bridge? Use g = 9.8 m/s².",
+   "hint": "Use the free-fall distance formula $s=\\tfrac{1}{2}gt^2$ with $t=3\\,$s and $g=9.8\\,$m s^{-2}.",
+   "answer": "For an object dropped (initial speed zero) in free fall, distance fallen is $s=\\tfrac{1}{2}gt^2$. Substitute $g=9.8\\,$m s^{-2} and $t=3\\,$s: \n\n$s=\\tfrac{1}{2}\\times 9.8\\times 3^2=0.5\\times 9.8\\times 9=44.1\\,$m. \n\nSo the bridge is 44.1 m high.",
+   "pages": [
+    6
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3072,
+   "tokensIn": 1949,
+   "tokensOut": 248,
+   "costUsd": 0.000983,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula, substitutes values accurately, and explains each step clearly, matching the passage and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q10",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "Is the acceleration zero at the highest point when a ball is thrown upwards?",
+   "hint": "Remember the common mistake noted in the free-fall section: what is said about velocity and acceleration at the highest point?",
+   "answer": "From the free-fall passage: when an object is thrown upwards, at the highest point its velocity is zero but the acceleration is still g downward. This is because gravity always acts on the object near Earth’s surface. So even though the instant speed is zero at the top, the acceleration is not zero; it equals g ≈ 9.8 m s⁻² downward. Therefore acceleration is not zero at the highest point.",
+   "pages": [
+    6
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2870,
+   "tokensIn": 1821,
+   "tokensOut": 180,
+   "costUsd": 0.000815,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer is physically correct, fully supported by the passage, and clearly explains the common mistake with step-by-step reasoning."
+   }
+  },
+  {
+   "id": "Q11",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "State Newton's first law of motion and explain inertia.",
+   "hint": "State the law as written: think about what happens when no resultant external force acts on a body.",
+   "answer": "Newton's first law (law of inertia): A body remains at rest or continues to move with uniform velocity in a straight line unless acted upon by a resultant external force. Inertia is the tendency of a body to resist a change in its state of motion. The greater the mass, the greater the inertia. For example, when a bus brakes suddenly passengers lurch forward because their bodies resist the change from moving to stopping; seat belts hold them back and save lives.",
+   "pages": [
+    7
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2406,
+   "tokensIn": 1432,
+   "tokensOut": 179,
+   "costUsd": 0.000716,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly states Newton's first law as in the passage, explains inertia using the passage's definition, and gives relevant examples from the passage. The explanation is clear and appropriate for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q12",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "A resultant force of 600 N acts on a motorcycle and rider of mass 200 kg. What is the acceleration?",
+   "hint": "Use Newton's second law: $F = ma$ and solve for $a$.",
+   "answer": "Newton's second law gives $F=ma$. Rearranging, $a=\\dfrac{F}{m}$. Substitute the values: $a=\\dfrac{600\\ \\text{N}}{200\\ \\text{kg}}=3\\ \\text{m s}^{-2}$. So the motorcycle and rider accelerate at 3 m s⁻².",
+   "pages": [
+    8,
+    7
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3812,
+   "tokensIn": 2149,
+   "tokensOut": 174,
+   "costUsd": 0.000885,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is fully correct, uses the correct formula from the passage, substitutes values, and explains each step clearly for a secondary student."
+   }
+  },
+  {
+   "id": "Q13",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "Are the weight of a book and the normal reaction of the table a Newton's third law pair?",
+   "hint": "Recall Newton's third law: action and reaction act on different bodies. Which bodies do the weight and the normal reaction act on?",
+   "answer": "No. The book's weight is the gravitational pull of the Earth on the book. The normal reaction is the push of the table on the book. Both these forces act on the same body (the book), so they are not an action–reaction pair. The third-law partner of the book's weight is the gravitational pull of the book on the Earth — those two forces are equal, opposite, and act on different bodies, as required by Newton's third law.",
+   "pages": [
+    8,
+    7
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2332,
+   "tokensIn": 1442,
+   "tokensOut": 199,
+   "costUsd": 0.000758,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is physically correct, fully grounded in the passages, and explains step-by-step why the forces are not a third-law pair, referencing the correct third-law partner and the requirement that action-reaction pairs act on different bodies."
+   }
+  },
+  {
+   "id": "Q14",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "A 2 kg trolley moving at 3 m/s hits a stationary 1 kg trolley and they stick together. What is their common velocity?",
+   "hint": "Use conservation of linear momentum: $m_1u_1 + m_2u_2 = (m_1+m_2)v$.",
+   "answer": "Initial momentum = 2 kg × 3 m s⁻¹ + 1 kg × 0 = 6 kg·m s⁻¹. After collision they stick, total mass = 2 + 1 = 3 kg. Use $v = \\dfrac{\\text{total initial momentum}}{\\text{total mass}} = \\dfrac{6}{3} = 2$ m s⁻¹. So their common velocity is 2 m s⁻¹.",
+   "pages": [
+    9
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2926,
+   "tokensIn": 1909,
+   "tokensOut": 203,
+   "costUsd": 0.000883,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is fully correct, uses the correct formula from the passage, shows all steps, and explains reasoning clearly for a secondary student."
+   }
+  },
+  {
+   "id": "Q15",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "Why do airbags reduce injuries in a car crash?",
+   "hint": "Think about impulse: how changing the time of a collision affects the force for the same change of momentum.",
+   "answer": "From the book, impulse equals force times time: $\\text{Impulse}=Ft=\\Delta p$. In a car crash a person's momentum changes quickly to zero (large $\\Delta p$). If the collision time $t$ is increased, the same $\\Delta p$ can be produced with a smaller force $F$ (because $F=\\Delta p/t$). Airbags and crumple zones increase the time of the impact. Therefore they reduce the force on the person and so reduce injuries. (See Unit 3 on Newton’s second law and impulse.)",
+   "pages": [
+    8
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": false,
+   "latencyMs": 2734,
+   "tokensIn": 2105,
+   "tokensOut": 217,
+   "costUsd": 0.00096,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is physically correct, fully grounded in the passages, and explains step-by-step how increasing collision time reduces force and injuries, as per the textbook."
+   }
+  },
+  {
+   "id": "Q16",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "Is work done when you carry a jerrycan horizontally at constant height?",
+   "hint": "Use the definition: work is done when a force moves its point of application in the direction of the force, $W=Fd\\cos\\theta$.",
+   "answer": "The lifting force on the jerrycan is vertical while its displacement is horizontal. The angle between force and displacement is 90°, so $\\cos 90^\\circ=0$ and $W=Fd\\cos\\theta=0$. Therefore no work is done against gravity when you carry the jerrycan horizontally at constant height (the lifting force does not move in its own direction).",
+   "pages": [
+    10
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2387,
+   "tokensIn": 1730,
+   "tokensOut": 185,
+   "costUsd": 0.000803,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly applies the definition and formula, uses the correct angle, and explains clearly why no work is done. It is fully supported by the passage and is clear for a secondary student."
+   }
+  },
+  {
+   "id": "Q17",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "A 0.5 kg mango falls from a branch 5 m high. What is its speed just before it hits the ground?",
+   "hint": "Use energy conservation: equate loss in gravitational potential energy to gain in kinetic energy, i.e. $mgh=\\tfrac{1}{2}mv^2$.",
+   "answer": "Given m = 0.5 kg and h = 5 m. Using $mgh=\\tfrac{1}{2}mv^2$, mass m cancels. So $v=\\sqrt{2gh}$. With g = 9.8 m s^{-2}, $v=\\sqrt{2\\times9.8\\times5}=\\sqrt{98}\\approx9.9\\text{ m s}^{-1}$. Thus the mango's speed just before impact is about 9.9 m/s.",
+   "pages": [
+    11
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2514,
+   "tokensIn": 1994,
+   "tokensOut": 211,
+   "costUsd": 0.00092,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is fully correct, uses the correct formula, cancels mass, substitutes values, and explains each step clearly. It matches the worked example and is well-suited for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q19",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "State the principle of conservation of energy.",
+   "hint": "Use the sentence that defines the principle in the Energy section.",
+   "answer": "Principle of conservation of energy: energy cannot be created or destroyed; it can only be transformed from one form to another. The total energy of an isolated system is constant. (This definition is given in the Unit 4 Energy section.)",
+   "pages": [
+    11
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2125,
+   "tokensIn": 1719,
+   "tokensOut": 130,
+   "costUsd": 0.00069,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is fully correct, directly quotes the passage, and clearly references the textbook section as a hint."
+   }
+  },
+  {
+   "id": "Q18",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "A pump lifts 600 kg of water through 10 m in 2 minutes using 700 W of electrical power. What is its efficiency?",
+   "hint": "Use the formulas for gravitational potential energy $E_p=mgh$, power $P=\\dfrac{E}{t}$, and efficiency $=\\dfrac{P_{out}}{P_{in}}\\times100\\%$.",
+   "answer": "Useful energy output = mgh = 600 kg × 9.8 m/s² × 10 m = 58,800 J. Time t = 2 minutes = 120 s. Useful power output P_out = E/t = 58,800 J / 120 s = 490 W. Electrical input power P_in = 700 W. Efficiency = (P_out / P_in) × 100% = (490 / 700) × 100% = 70%. So the pump's efficiency is 70%.",
+   "pages": [
+    12,
+    11
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3034,
+   "tokensIn": 1870,
+   "tokensOut": 241,
+   "costUsd": 0.00095,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer is fully correct, follows the textbook method, and explains each calculation step clearly for a secondary student."
+   }
+  },
+  {
+   "id": "Q20",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "What happens to the gravitational force between two masses if the distance between them doubles?",
+   "hint": "Use Newton's inverse-square law: how does force depend on distance in $F = \\dfrac{Gm_1m_2}{r^2}$?",
+   "answer": "Newton's law of universal gravitation (page 13) gives $F = \\dfrac{Gm_1m_2}{r^2}$. This is an inverse-square law, so if the distance $r$ doubles ($r \\to 2r$), the denominator becomes $(2r)^2 = 4r^2$. The force becomes one quarter of its original value. In other words, the gravitational force becomes four times smaller when the distance doubles (page 13).",
+   "pages": [
+    13
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2970,
+   "tokensIn": 1933,
+   "tokensOut": 195,
+   "costUsd": 0.000873,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly applies the inverse-square law, uses the formula, explains the effect of doubling distance, and refers to the passage. Reasoning is clear and step-by-step."
+   }
+  },
+  {
+   "id": "Q21",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "What is the difference between mass and weight?",
+   "hint": "Think: which one stays the same when you go to the Moon, and which one changes because gravity is different? Use the relation $W=mg$.",
+   "answer": "Mass is the amount of matter in an object. It is measured in kilograms (kg) and does not change from place to place. Weight is the force of gravity on that mass. Weight equals mass times gravitational field strength: $W=mg$. Weight is measured in newtons (N) and changes when $g$ changes (for example, a person has the same mass on Earth and on the Moon, but a smaller weight on the Moon because $g$ there is smaller).",
+   "pages": [
+    14
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2297,
+   "tokensIn": 1724,
+   "tokensOut": 218,
+   "costUsd": 0.000867,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly distinguishes mass and weight, uses the correct formula, units, and explains how weight changes with gravity while mass does not. It is clear and well-suited for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q22",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "What is a geostationary satellite?",
+   "hint": "Think about its orbit height, direction and period so it stays above the same point on Earth.",
+   "answer": "A geostationary satellite is a satellite that orbits above the Earth's equator in the same direction as the Earth's rotation. It has a period of 24 hours, so it matches the Earth's rotation and therefore appears fixed above one point on the ground. These satellites orbit at about 36 000 km above the Earth and are used for services like television and weather monitoring.",
+   "pages": [
+    15
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2561,
+   "tokensIn": 790,
+   "tokensOut": 163,
+   "costUsd": 0.000523,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly defines a geostationary satellite, includes orbit height, direction, period, and explains why it appears fixed. All details are supported by the passage and the explanation is clear and age-appropriate."
+   }
+  },
+  {
+   "id": "Q23",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "Why is heat not the same thing as temperature?",
+   "hint": "Think: which one is energy and which one measures average particle motion?",
+   "answer": "Temperature measures how hot or cold a body is. It is related to the average kinetic energy of the particles and is measured in kelvin (K). Heat is energy transferred from a hotter body to a colder body because of a temperature difference and is measured in joules (J). So temperature is a measure (how hot) while heat is energy transferred between bodies. For example from the book: a bathtub of warm water may have more internal energy (more heat content) than a cup of boiling water even though its temperature is lower. This shows temperature and heat are different quantities with different units.",
+   "pages": [
+    16,
+    17
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2458,
+   "tokensIn": 1753,
+   "tokensOut": 201,
+   "costUsd": 0.00084,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer clearly distinguishes heat and temperature, uses correct definitions and units from the passage, and gives a relevant example. The explanation is step-by-step and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q24",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "How much heat is needed to warm 2 kg of water from 20 °C to 70 °C?",
+   "hint": "Use the specific heat formula $Q = mc\\,\\Delta\\theta$ with water's $c$ from the table.",
+   "answer": "We use $Q=mc\\,\\Delta\\theta$. For water, $c=4200\\ \\text{J kg}^{-1}\\text{K}^{-1}$. Mass $m=2\\ \\text{kg}$. Temperature change $\\Delta\\theta=70-20=50\\ \\text{K}$. So\n$Q=2\\times4200\\times50=420\\,000\\ \\text{J}=420\\ \\text{kJ}$.",
+   "pages": [
+    17
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2559,
+   "tokensIn": 1987,
+   "tokensOut": 208,
+   "costUsd": 0.000913,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula, values from the passage, and shows clear step-by-step reasoning suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q25",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "Explain the three modes of heat transfer.",
+   "hint": "Name the three modes and give one short description of how each transfers energy.",
+   "answer": "There are three modes of heat transfer in the book:\n\n1) Conduction: Energy is passed between vibrating particles and by free electrons in metals. It needs a medium (mainly solids). Example: a metal spoon in hot tea gets hot. (page 18)\n\n2) Convection: Warm parts of a fluid expand, become less dense and rise while cooler parts sink. It needs a medium (liquids and gases). Example: land and sea breezes near Lake Kivu. (page 18)\n\n3) Radiation: Energy is carried by electromagnetic (infrared) waves and can travel without any medium. Example: heat from the Sun reaching the Earth. Also, dull black surfaces are best absorbers and emitters while shiny surfaces reflect radiation. (page 18)",
+   "pages": [
+    18
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3058,
+   "tokensIn": 1834,
+   "tokensOut": 253,
+   "costUsd": 0.000964,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly names, describes, and gives examples for all three modes, and all details are supported by the passage. The explanation is clear and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q26",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "State Hooke's law.",
+   "hint": "Use the definition given under Hooke's law about extension and load within the elastic limit.",
+   "answer": "Hooke's law: Within the elastic limit, the extension of a spring is directly proportional to the load (force) applied. Mathematically, $F = kx$, where $F$ is the force (N), $x$ the extension (m) and $k$ the spring constant (N m⁻¹). A stiffer spring has a larger $k$.",
+   "pages": [
+    19
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2348,
+   "tokensIn": 1494,
+   "tokensOut": 187,
+   "costUsd": 0.000748,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly states Hooke's law as given in the passage, includes the mathematical form, defines the variables, and adds the note about spring constant, all of which are directly supported. The explanation is clear and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q27",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "What happens to the stiffness when two identical springs are joined in parallel?",
+   "hint": "Use the rule for springs in parallel: how do spring constants add?",
+   "answer": "For springs in parallel the effective spring constant is the sum: $k = k_1 + k_2$. If the two springs are identical, each has the same constant $k_1=k_2=k$. Then the combined stiffness is $k_{total}=k+k=2k$. This means the pair is twice as stiff as one spring and so stretches half as much under the same load.",
+   "pages": [
+    20
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2213,
+   "tokensIn": 1704,
+   "tokensOut": 159,
+   "costUsd": 0.000744,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly applies the parallel spring constant rule, uses the passage's formula, and explains the physical meaning clearly and step-by-step."
+   }
+  },
+  {
+   "id": "Q29",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "A 6 Ω and a 3 Ω resistor are in parallel across a 12 V battery. What is the total resistance and the total current?",
+   "hint": "Use the parallel resistance formula: $\\dfrac{1}{R} = \\dfrac{1}{R_1}+\\dfrac{1}{R_2}$. Then use Ohm's law $V=IR$ to find total current.",
+   "answer": "Resistors 6 Ω and 3 Ω in parallel: first compute reciprocal total resistance\n$\\dfrac{1}{R}=\\dfrac{1}{6}+\\dfrac{1}{3}=\\dfrac{1}{6}+\\dfrac{2}{6}=\\dfrac{3}{6}=\\dfrac{1}{2}$. So $R=2\\ \\Omega$. Use Ohm's law with battery 12 V: $I=\\dfrac{V}{R}=\\dfrac{12\\ \\text{V}}{2\\ \\Omega}=6\\ \\text{A}$. Thus total resistance is 2 Ω and total current is 6 A.",
+   "pages": [
+    25
+   ],
+   "in_book": true,
+   "keyCoverage": 0.6666666666666666,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 3307,
+   "tokensIn": 1666,
+   "tokensOut": 262,
+   "costUsd": 0.000941,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly applies the parallel resistance formula and Ohm's law, with clear step-by-step reasoning and all steps supported by the passage."
+   }
+  },
+  {
+   "id": "Q30",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "A student hears an echo from a cliff 2 s after shouting. How far is the cliff? Speed of sound 343 m/s.",
+   "hint": "Use the echo distance formula: the sound travels to the cliff and back, so d = vt/2.",
+   "answer": "The book gives the echo formula: d = \\dfrac{v t}{2}. Here v = 343 m s⁻¹ and t = 2 s. So d = \\dfrac{343 \\times 2}{2} = 343 m. The cliff is 343 metres away.",
+   "pages": [
+    29
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 2293,
+   "tokensIn": 1918,
+   "tokensOut": 145,
+   "costUsd": 0.00077,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula, substitutes values accurately, and explains each step clearly, matching the passage and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "Q28",
+   "set": "curriculum",
+   "model": "openai:gpt-5-mini",
+   "lang": "en",
+   "question": "Two charges of +2 µC and -3 µC are 0.3 m apart. What is the force between them?",
+   "hint": "Use Coulomb's law: $F=\\dfrac{kQ_1Q_2}{r^2}$ with $k=9.0\\times10^{9}\\ \\mathrm{N\\,m^2\\,C^{-2}}$.",
+   "answer": "Given Q1 = +2 μC = 2×10^{-6} C, Q2 = -3 μC = -3×10^{-6} C, r = 0.3 m and k = 9.0×10^{9} N·m^2·C^{-2}. Substitute into Coulomb's law:\n\n$F = \\dfrac{9.0\\times10^{9} \\times (2\\times10^{-6}) \\times (3\\times10^{-6})}{(0.3)^2}$. Calculate numerator: 9.0×10^{9} × 6×10^{-12} = 54×10^{-3} = 0.054. Denominator: (0.3)^2 = 0.09. So $F = \\dfrac{0.054}{0.09} = 0.6\\ \\mathrm{N}$. The charges are opposite, so the force is attractive. Final answer: 0.6 N, attractive.",
+   "pages": [
+    22
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5185,
+   "tokensIn": 1920,
+   "tokensOut": 362,
+   "costUsd": 0.001204,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula, substitutes values accurately, shows all calculation steps, and explains the direction of the force. All reasoning is supported by the passage and is clear for a secondary student."
+   }
+  },
+  {
+   "id": "B01",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Itegeko rya mbere rya Newton rivuga iki?",
+   "hint": "Soma iteguro ryanditse: \"A body remains at rest or continues to move with uniform velocity in a straight line unless acted upon by a resultant external force.\"",
+   "answer": "Itegeko rya mbere rya Newton (law of inertia) rivuga ko ikintu kiguma gihagaze cyangwa kigakomeza kugenda kinyuze mu murongo wuzuye kandi kigafite umuvuduko udahindutse ubwo nta mbaraga ziturutse hanze (resultant external force) zigihinduraho. Ibi bisobanura ko kubura kw’ihinduka ry’umuvuduko biterwa n’uko nta mbaraga z’umusaruro zibikoraho. Inertia (ubushake bwo kudahinduka kwa moteri) ni yo mpamvu umugenzi aba yizanwa imbere iyo imodoka ihagarara byihuse; abantu bakoresha imikandara y’umubiri (seat belts) kurokora ubuzima. Itegeko kandi rihamya ko uko ubwinshi (mass) bwiyongera, niko inertia iba nini kurushaho.",
+   "pages": [
+    7
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 6175,
+   "tokensIn": 1775,
+   "tokensOut": 314,
+   "costUsd": 0.001072,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer correctly and completely states Newton's first law, explains inertia, gives relevant examples, and is clearly structured for a secondary student. All points are grounded in the passages."
+   }
+  },
+  {
+   "id": "B02",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Itandukaniro hagati y'uburemere (weight) n'ingano (mass) ni irihe?",
+   "hint": "Fata imvugo ziri ku rupapuro zivuga ibijyanye na mass (ingano) na weight (uburemere); reba uburyo buri kimwe gisobanurwa n’uko gihuzwa na g (gravitational field strength).",
+   "answer": "Mu gitabo (page 14) ingano (mass) isobanurwa nk'ibintu biriho (amount of matter) kandi ntihinduka aho uri; ikagira ikimenyetso kg. Uburemere (weight) ni imbaraga (force) zo gukururwa n'isi ku kintu; kibarwa na $W=mg$ kandi kigira unité N (newton). Ibi bivuze ko: \n- Ingano (mass) ni umubare w'ibiri mu kintu, uba utahinduka niba ujya ku kwezi cyangwa ku isi. (Dimension [M], unité kg.)\n- Uburemere (weight) ni imbaraga zitangwa na gravitational field strength $g$ ku kintu gifite mass; kigira unité N kandi gihinduka bitewe na $g$ (ku Isi $g\\approx9.8\\ \\mathrm{N\\,kg^{-1}}$ nk'uko mu gitabo kibigaragaza). \nUrugero rutangwa mu gitabo: umuntu ufite mass 70 kg aba afite uburemere 686 N ku isi ariko agira uburemere buri munsi kuri kwezi aho $g\\approx1.6\\ \\mathrm{N\\,kg^{-1}}$ (page 14).",
+   "pages": [
+    14
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 8114,
+   "tokensIn": 2429,
+   "tokensOut": 440,
+   "costUsd": 0.001487,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer clearly distinguishes mass and weight using textbook definitions, units, and examples. All statements are supported by the passage, and the explanation is step-by-step and age-appropriate."
+   }
+  },
+  {
+   "id": "B04",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Resistors ebyiri za 6 Ω na 3 Ω zifatanyije mu buryo bwa parallel. Resistance yose ni angahe?",
+   "hint": "Shyira mu bikorwa ifishi yo ku rupapuro: $\\dfrac{1}{R} = \\dfrac{1}{R_1} + \\dfrac{1}{R_2}$.",
+   "answer": "Dufite resistors ebyiri muri parallel: $R_1=6\\ \\Omega$ na $R_2=3\\ \\Omega$. Dukurikije ifishi yo muri parallel: $\\dfrac{1}{R} = \\dfrac{1}{6} + \\dfrac{1}{3}$. Kubara: $\\dfrac{1}{6} + \\dfrac{1}{3} = \\dfrac{1}{6} + \\dfrac{2}{6} = \\dfrac{3}{6} = \\dfrac{1}{2}$. Bivuze ko $\\dfrac{1}{R} = \\dfrac{1}{2}$, rero $R = 2\\ \\Omega$. Ibisobanuro: resistance yose muri parallel iba ntoya kurusha iya 3 Ω (resistor ntoya muri zo).",
+   "pages": [
+    25
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 7594,
+   "tokensIn": 2224,
+   "tokensOut": 330,
+   "costUsd": 0.001216,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer uses the correct formula, shows all calculation steps, and explains the result clearly, matching the passage and suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "B03",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Sobanura itegeko rya Hooke.",
+   "hint": "Itegeko riri kuvuga ko uko umugozi (spring) wiyongera (extension) bigira urugero ruhoraho n\u0002imbaraga (load) zimukoreshejwe kugeza aho atagikomeza kuba elastic.",
+   "answer": "Itegeko rya Hooke rivuga ko mu gihe umugozi cyangwa ikindi kintu kiri mu murongo w\u0002uburyo bw\u0002elastic (within the elastic limit), kwiyongera kw\u0002uburebure bwawo (extension, $x$) bihora bibarwa neza n\u0002imbaraga zimukubiyemo (force, $F$). Bivugwa muformula $F = kx$, aho $k$ ari umubare witwa spring constant (kigereranyo cy\u0002ubukomere) ufite unit N m^{-1}. Iyo umugozi ukomeye (stiffer) uba ufite $k$ nini. Urugero rwo mu gitabo: iyo umugozi wipimishije ukoresheje masses, guhera kuri 0 g kugeza 300 g extension yari proportional na load, kandi kubara $k$ byavuye kuri $k=\\dfrac{1.0}{0.02}=50\\ \\text{N m}^{-1}$. Iyo load irenze urugero runaka (limit of proportionality) extension ntiyakomeza kuba proportional. Kandi ni ingenzi kwibuka ko extension ari itandukaniro ry\u0002uburebure ($x = l - l_0$), si uburebure bwose.",
+   "pages": [
+    19
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 8255,
+   "tokensIn": 1720,
+   "tokensOut": 455,
+   "costUsd": 0.00134,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly explains Hooke's law, uses the formula, refers to the elastic limit, gives a textbook example, and clarifies extension vs. length. All points are grounded and clearly explained for a secondary student."
+   }
+  },
+  {
+   "id": "B05",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Kuki ubushyuhe (heat) atari kimwe na temperature?",
+   "hint": "Tekereza ku kigero cyimbaraga z'uturemangingo (average kinetic energy) n'ukuntu umurimo (energy) ushobora kuba munini kubera ubwinshi bw'ikintu.",
+   "answer": "Muri iki gitabo ubushyuhe (heat) bivuga ingufu zishobora kwimurizwa (energy transferred) ava ku kintu gishyushye zijya ku gikonje kubera itandukaniro rya temperature. Temperature ni igipimo cy'ubushyuhe bw'umubiri, kireba uburyo uturemangingo twawo tugenda (average kinetic energy). Urugero rwo muri gitabo: icupa nini ry'amazi ashyushye rishobora kugira ingufu nyinshi (internal energy) kurusha ikiyiko cy'amazi abira, n'ubwo temperature y'ikiyiko ishobora kuba iri hejuru. Iyo niyo mpamvu bavuga ko heat na temperature si bimwe: temperature ni igipimo (measure) naho heat ni ingufu zoherezwa (energy transfer). Imyitozo iboneka ku rupapuro rwanditse neza: \"Common mistake: heat and temperature are not the same thing.\" (page 16).",
+   "pages": [
+    16
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 6993,
+   "tokensIn": 2102,
+   "tokensOut": 340,
+   "costUsd": 0.001205,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer clearly distinguishes heat and temperature, uses textbook definitions, gives relevant example, and explains reasoning step-by-step for a secondary student."
+   }
+  },
+  {
+   "id": "B08",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Radiyo ifite frequency ya 100 MHz. Wavelength yayo ni angahe?",
+   "hint": "Koresha umubare w’umuvuduko w’imizindaro ya radio (3×10^8 m s⁻¹) n’ifrequency, hanyuma ukoreshe equation $v=f\\lambda$ kugira ngo ubone $\\lambda$.",
+   "answer": "Duhereye kuri equation y’imizindaro (wave equation) $v = f\\lambda$. Turazi ko umuvuduko w’imizindaro ya radio ari $v = 3\\times10^8\\ \\text{m s}^{-1}$ kandi frequency ni $f = 100\\ \\text{MHz} = 1\\times10^8\\ \\text{Hz}$. Gushyira mu equation: $\\lambda = \\dfrac{v}{f} = \\dfrac{3\\times10^8}{1\\times10^8} = 3\\ \\text{m}$. Bityo wavelength ni 3 m.",
+   "pages": [
+    28
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 6896,
+   "tokensIn": 2211,
+   "tokensOut": 307,
+   "costUsd": 0.001167,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "The answer uses the correct formula, substitutes values accurately, and explains each step clearly for a secondary student. All reasoning is supported by the passage."
+   }
+  },
+  {
+   "id": "B07",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Umuraba (wave) ni iki?",
+   "hint": "Soma igika 10.1: uko umuraba (wave) usobanurwa n'icyo ukora.",
+   "answer": "Umuraba (wave) ni ihungabana (disturbance) ritwara ingufu (energy) riva ahantu rimwe rijya ahandi ariko ritayimura ibintu (ritajya ritwara matter). Ibyo biba ni uko utunyangingo tw'ikinyabutabire (particles of the medium) twibagirwa tukunguruka gusa ku mwanya w'akaruhuko twari dufite. Hariho ubwoko bubiri: umuraba uzunguruka uzengurutse umurongo wo kugenda (transverse wave) aho particles ziyunguruka ku mpande zigatandukanye n'icyerekezo umuraba ugendamo — urugero: imiraba y'amazi (water ripples), urumuri (light); n'umuraba w'inyongera no kugabanuka (longitudinal wave) aho particles ziyunguruka mu murongo umwe n'icyerekezo cy'umuraba — urugero: ijwi (sound). Imiraba y'imashini (mechanical waves) nka sound na water waves ikenera medium; imiraba y'amashanyarazi (electromagnetic waves) nka light ishobora kunyura mu busa (vacuum).",
+   "pages": [
+    27
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 7435,
+   "tokensIn": 1844,
+   "tokensOut": 379,
+   "costUsd": 0.001219,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer is physically correct, complete, and well-grounded in the passage. It clearly defines a wave, describes particle motion, types of waves, and gives examples, all in a clear, step-by-step manner suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "B06",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Ni ubuhe buryo butatu bwo guhererekanya ubushyuhe?",
+   "hint": "Tekereza ku buryo ubushyuhe butwarwa: binyuzwa mu gukoranya (conduction), mu guhumeka cyangwa kugenda kw'amazi n'umwuka (convection), no mu miraba y'amashanyarazi (radiation).",
+   "answer": "Mu gitabo cyawe havugwa uburyo butatu bwo guhererekanya ubushyuhe (heat transfer):\n\n1) Gukoranya (conduction): ni igihe uturemangingo duha imbaraga z'ubushyuhe duturutse ku guhiga kw'uduce duto, cyane cyane mu bintu bikomeye (solids). Urugero: isuka y'icyuma iri mu cyayi gishyushye irushaho gushyuha. (page 18)\n\n2) Gukonveksyon (convection): bibaho mu myunyungugu (liquids) n'umwuka (gases) igihe ibice bishyushye byagabanuka mu bubobere, bigatuma bizamuka naho ibice bikonja bikamanuka. Urugero: umuyaga uba hagati y’ubutaka n’ubwato hafi ya Lake Kivu. (page 18)\n\n3) Imiraba (radiation): ubushyuhe butwarwa n'imiraba y'amashanyarazi (infrared electromagnetic waves) kandi nta kintu kibikwiriye (medium) kugira ngo bigende. Urugero: ubushyuhe buturuka ku Izuba bugera ku Isi. (page 18)",
+   "pages": [
+    18
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 8517,
+   "tokensIn": 2119,
+   "tokensOut": 417,
+   "costUsd": 0.001364,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly names and explains all three modes of heat transfer, gives examples, and grounds each point in the passage. The explanation is clear and step-by-step, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "B09",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Itandukaniro hagati ya distance na displacement ni irihe?",
+   "hint": "Ufate urugendo: ese urebye intera yose wanyuzemo (path) cyangwa uko kuva aho watangiriye kugeza aho ugeze mu murongo uhamye (straight-line)?",
+   "answer": "Distance (intera) ni uburebure bwose bw'inzira wanyuzemo. Ni scalar, bivuze ko ifite gusa umubare (urugero m) nta murongo. Displacement (displacement) ni intera y'umurongo uhamye hagati y'aho watangiriye n'aho wageze hamwe n'icyerekezo. Ni vector, bivuze ko ifite umubare na direction (urugero 200 m east). Urugero rwo kuri paji 4: umunyeshuri atembera 300 m mu burengerazuba ajya ku isoko, noneho agaruka 100 m mu burasirazuba; distance ni 400 m ariko displacement ni 200 m east. (Ibi biri kuri paji 4.)",
+   "pages": [
+    4
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 6574,
+   "tokensIn": 2060,
+   "tokensOut": 322,
+   "costUsd": 0.001159,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer clearly distinguishes distance and displacement, uses correct definitions, scalar/vector distinction, and gives a grounded example from the passage. Reasoning is step-by-step and age-appropriate."
+   }
+  },
+  {
+   "id": "B12",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Kuki amazu acomekwa mu buryo bwa parallel?",
+   "hint": "Reba mu gice kivuga insinga n'uburyo amashanyarazi ategurwa mu mazu (resistors in parallel).",
+   "answer": "Amazu acomekwa mu buryo bwa parallel kuko buri gikoresho (urugero: frigo, amatara) kiba kigomba kubona umuraba (voltage) wuzuye wa mains (230 V). Mu gitabo bavuga ko mu buryo bwa parallel: umuvuduko (potential difference) uba ungana kuri buri branche, umuriro (current) ukagenda ugabanywa hagati y’ibice (I = I1 + I2), kandi niba hari umuhuzamuriro uceceka (break) indi branche iracyakora. Ibi bivuze ko nta gikoresho gihagarara cyose igihe kimwe iyo hari kimwe gikatika; kandi buri gikoresho kibona amashanyarazi ku rwego rukwiriye. Ikindi kandi total resistance mu parallel iba ntoya kurusha resistance ntoya muri izo zose, bigatuma amashanyarazi abasha kugera neza ku bikoresho byinshi udahohoterwa na voltage idahagije. Ibi byose biri ku rupapuro rugaragaza uko insinga zikoze muri parallel n’inyungu zacyo.",
+   "pages": [
+    25
+   ],
+   "in_book": true,
+   "keyCoverage": 0.5,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 6802,
+   "tokensIn": 2127,
+   "tokensOut": 333,
+   "costUsd": 0.001198,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly explains that parallel wiring gives each appliance full voltage, allows independent operation, and references the relevant textbook table. The explanation is clear, step-by-step, and well-suited for a secondary student."
+   }
+  },
+  {
+   "id": "B11",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Kuki inyubako zikenera umurindankuba (lightning conductor)?",
+   "hint": "Tekereza ku ngaruka z’inkuba n’icyo umurindankuba ukora — umurindankuba utanga inzira yoroheje yo kujyana amashanyarazi ajyanye n’inkuba ku isi (earth).",
+   "answer": "Mu gitabo kuri paji 23 havuga ko inkuba (lightning) ari imwe mu ngaruka za electrostatics kandi ko mu Rwanda hariho inkuba nyinshi. Umurindankuba (lightning conductor) ukora utanga inzira ifite ubudahangarwa buke (low-resistance path) kuri charge y’inkuba, bityo ikajyanwa neza ku isi (earth). Ibi birinda ko umuriro ukwirakwira mu nyubako, ukangiza insinga, ibikoresho cyangwa ukagira umuriro wica. Mu magambo macye: umurindankuba ufashe gukura amashanyarazi y’inkuba mu nyubako yizewe, ukayajyana ku isi aho atabangamiye abantu n’imitungo.",
+   "pages": [
+    23
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 7774,
+   "tokensIn": 1967,
+   "tokensOut": 308,
+   "costUsd": 0.001108,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer is physically correct, fully grounded in the passage, and clearly explains both the function and importance of a lightning conductor, with step-by-step reasoning suitable for a secondary student."
+   }
+  },
+  {
+   "id": "B10",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Ingufu (energy) ntishobora kuremwa cyangwa gusenywa. Sobanura iri hame.",
+   "hint": "Tekereza ku buryo ingufu zihinduka: icyitegererezo cy’amazi abitswe hejuru y’imiyoboro (dam) atanga umuvuduko n’imbaraga – ni iki kigumaho mu buryo bwa rusange?",
+   "answer": "Iri hame ni uko ingufu (energy) ntishobora kuremwa cyangwa gusenywa; ishobora gusa guhinduka kuva ku bwoko bumwe ijye ku bundi. Mu gitabo (Unit 4, page 11) bavuga ko total energy mu sisitemu itangana n’iyo muvandimwe itagerwaho n’imbaraga zinyuranye ari constant. Urugero rwo ku rupapuro ni amazi abitswe inyuma ya dam: ayo mazi afite gravitational potential energy (E_p = mgh). Iyo amazi agamije, iyo energy ihinduka kinetic energy ($E_k = \\tfrac{1}{2}mv^2$). Mu ngero mu gitabo, bakoresheje umwero wa mango: mgh = \\tfrac{1}{2}mv^2, aho mass (m) igaragara ku mpande zombi igasibanganywa, bityo ingufu zize zitakara ahubwo zihinduka. Ibi bivuze ko niba nta mbaraga z’inyongera zinjira cyangwa zisohoka (nka air resistance ititabwa), igiteranyo cy’ingufu zihari kiguma ari kimwe. Ubuyobozi bwa principe: \"energy cannot be created or destroyed; it can only be transformed from one form to another.\" (page 11).",
+   "pages": [
+    11
+   ],
+   "in_book": true,
+   "keyCoverage": 0.5,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 8662,
+   "tokensIn": 2369,
+   "tokensOut": 439,
+   "costUsd": 0.00147,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer is physically correct, fully grounded in the passage, and explains with clear examples and step-by-step reasoning suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "B13",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Icyogajuru cya geostationary ni iki?",
+   "hint": "Tekereza ku gihe (period) cyo kuzunguruka: ni iki cyihariye kucyogajuru gifite igihe kingana na saa 24?",
+   "answer": "Icyogajuru cya geostationary (geostationary satellite) ni icyogajuru kibona umwanya uhagaze hejuru y’akazu kamwe ku isi. Kimwe n’uko igitondo n’ijoro ku isi bihoraho, iki cyogajuru kizunguruka mu ntera ya hafi ya km 36 000 hejuru y’umurongo w’ubutaka (equator), kandi gikora urugendo rumara amasaha 24 (period = 24 h). Kubera ko kigenda mu kuyunguruka kwa Isi (same direction as Earth’s rotation) kandi gifite igihe kimwe n’icyo isi, kigaragara nko gihagaze mu mwanya umwe ku butaka. Mu gitabo, ibi byavuzwe ku rupapuro 15.",
+   "pages": [
+    15
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 6150,
+   "tokensIn": 1138,
+   "tokensOut": 317,
+   "costUsd": 0.000918,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer is physically correct, fully grounded in the passage, and clearly explains the concept step by step with a helpful hint."
+   }
+  },
+  {
+   "id": "B14",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Ikosa rya systematic ritandukaniye he n'irya random?",
+   "hint": "Tekereza ku mpamvu zibitera: ese ikosa riba rirema buri gihe mu buryo bumwe cyangwa riba ritunguranye buri gihe?",
+   "answer": "Ikosa rya systematic (ikosa rya sisitemu) rituruka ku gikoresho cyangwa ku buryo bwo gupima kandi riba rihora mu cyerekezo kimwe. Urugero: vernier ifite zero error izatanga umubare ukomeza kuba mubi mu buryo bumwe; kugira ngo ugabanye bene ayo makosa ushyiraho calibration cyangwa ukosore zero error. Ku rundi ruhande, ikosa rya random (ikosa ry'impinduka zidateganijwe) ni izo mpinduka zitandukanye buri gihe kandi zidashobora guteganywa, nko gutinda kwa maso umuntu ukoresha isaha (reaction time) — ugabanya aya makosa ukoresheje gusubiramo ibipimo ugafata average. Mu magambo macye: systematic = ibitera buri gihe mu murongo umwe (korera calibration), random = impinduka zitunguranye (soma kenshi ubone average).",
+   "pages": [
+    3
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5959,
+   "tokensIn": 2214,
+   "tokensOut": 333,
+   "costUsd": 0.00122,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer clearly distinguishes systematic and random errors, gives causes, examples, and reduction methods as in the passage, and uses clear step-by-step reasoning with a helpful summary."
+   }
+  },
+  {
+   "id": "B16",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda: what is power and what is its unit?",
+   "hint": "Fata iforomo yerekana igipimo cy'akazi mu gihe: $P=\\dfrac{W}{t}$ cyangwa $P=\\dfrac{E}{t}$.",
+   "answer": "Imbaraga (power) ni urugero rw’uko akazi (work) cyangwa ingufu (energy) byimurwa mu gihe. Mu nyandiko ya S4, zigaragaza iforomo: $P=\\dfrac{W}{t}=\\dfrac{E}{t}$. Ibi bisobanura ko niba akazi W cyangwa ingufu E zakozwe mu gihe t, imbaraga ni igipimo cya W cyangwa E kuri buri segonda. Hari n’indi iforomo iyo umubiri ugenda ku muvuduko udahinduka v munsi y’imbaraga F: $P=Fv$.  Umwe muri za jednosti (unit) za SI ni watt (W). 1 W = 1 J s^{-1}, bisobanura ko watt imwe ari akazi ka 1 joule gakorwa mu gihe cya 1 segonda. (Aho nakuyemo aya magambo: pages 10, 11, 12, 26).",
+   "pages": [
+    10,
+    11,
+    12,
+    26
+   ],
+   "in_book": true,
+   "keyCoverage": 0.5,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 6526,
+   "tokensIn": 2339,
+   "tokensOut": 375,
+   "costUsd": 0.001335,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly defines power, gives the formula, explains the unit, and relates all to the passages. Clear and step-by-step in Kinyarwanda, suitable for a 16-year-old."
+   }
+  },
+  {
+   "id": "B15",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda: what is momentum and how is it calculated?",
+   "hint": "Momentum ni ingano $p = mv$ (pivuga umubare w'ubwigunge bwa gibanje).",
+   "answer": "Momentum (mu Cyongereza: momentum) ni ingano y'ibintu byimuka; igaragaza uko ibintu bigoye guhagarikwa. Mu nyandiko yawe, momentum iba $p = mv$, aho $m$ ari ubunini (mass) mu kg na $v$ ari umuvuduko (velocity) mu m s⁻¹. Igipimo cya momentum ni kg m s⁻¹ kandi ni vecteur (ifite icyerekezo kimwe n'umuvuduko). Urugero ruri mu gitabo: iyo trolley ifite ubunini 2 kg ikagenda ku muvuduko wa 3 m s⁻¹, momentum yayo ni $p=2\times3=6\\ \\text{kg m s}^{-1}$. Iyo sisitemu ifunze idafite imbaraga z'inyuma, momentum yose mbere y'impanuka ihwanye na yose nyuma (conservation of linear momentum). (pages: 8, 9)",
+   "pages": [
+    8,
+    9
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 9854,
+   "tokensIn": 1300,
+   "tokensOut": 349,
+   "costUsd": 0.001023,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 1,
+    "pedagogy": 2,
+    "note": "Answer correctly defines momentum, gives the formula, units, and an example, all matching the passage. However, it adds conservation of momentum, which is not in the provided passages, so grounding is 1."
+   }
+  },
+  {
+   "id": "B17",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda what Young's modulus means.",
+   "hint": "Tekereza ku muyoboro (wire) ufite uburebure bwa mbere $L$, ubuso bwa gatatu $A$, ukongerwaho imbaraga $F$ bikagutera kwaguka $e$; ni hehe wahera ukareba igipimo cyo kugororoka ukoresheje umurongo $\\dfrac{F}{A}$ na $\\dfrac{e}{L}$?",
+   "answer": "Young's modulus (mu Cyongereza) ni umubare upima uko ikintu gikomera (stiffness). Mu gitabo: iyo dufite umugozi (wire) ufite uburebure bwambere $L$ n'ubuso bwa gatatu $A$, iyo ushyizwemo imbaraga (force) $F$ bikagutera kwaguka (extension) $e$, dusobanura:\n- Tensile stress (igitutu cyo gukuba) $\\sigma = \\dfrac{F}{A}$ (Pa)\n- Tensile strain (kwaguka ku burebure) $\\varepsilon = \\dfrac{e}{L}$ (nta unit)\n\nYoung's modulus ni igipimo cya stress kuri strain: $E=\\dfrac{\\text{stress}}{\\text{strain}}=\\dfrac{FL}{Ae}$. Ibi bivuze ko Young's modulus igaragaza uko ibintu bidakunda kwaguka iyo ushyizemo imbaraga: umubare munini wa $E$ (nk'icyuma) bisobanura ko gikomeye kandi kitagoroka; umubare muto wa $E$ (nka rubber) bisobanura ko gikunda kwaguka byoroshye. Unit ni Pascal (Pa).",
+   "pages": [
+    20
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 10619,
+   "tokensIn": 1255,
+   "tokensOut": 490,
+   "costUsd": 0.001294,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly defines Young's modulus, uses formulas from the passage, and explains physical meaning with clear step-by-step reasoning in Kinyarwanda, as guided by the hint."
+   }
+  },
+  {
+   "id": "B18",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda what free fall is.",
+   "hint": "Fata igitekerezo ko ikintu kumanuka gusa kubera imbaraga za rukurura (gravity) kandi nta kimenyetso cy’uko umwuka kiri kubangamira (air resistance).",
+   "answer": "Kumanuka ku buntu (free fall) ni igihe ikintu kumanuka kigikorerwa gusa n’imbaraga za rukurura (gravity), nta kurwanya gutangwa n’umwuka (air resistance) cyangwa izindi mbaraga. Hafi y’isi, ibintu byose biri mu kumanuka ku buntu bigira umwihuto (acceleration) ungana na $g \\\\approx 9.8\\ \\mathrm{m\\ s^{-2}}$, ukerekeza hasi. Mu mibare y’imikino y’imodoka (equations of motion) wakoresha $a=g$ igihe ufashe ko igana hasi ari cyo cyerekezo cyiza, cyangwa $a=-g$ igihe ufashe ko hejuru ari cyo cyerekezo cyiza. Urugero muri bitabo: ibuye rimanikwa ku kiyaga nyuma y’amasani 3 ryaturitse mu mazi nyuma y’igihe t = 3 s, uburebure bwa ibiraro bwabarwaga nka $s=\\tfrac{1}{2}gt^2=44.1\\ \\mathrm{m}$ kandi umuvuduko ku kugwa ku mazi wari $v=gt=29.4\\ \\mathrm{m\\ s^{-1}}$. Icyitonderwa: ku gihe cyo kugera hejuru (highest point) umuvuduko uba zero ariko umwihuto (acceleration) ukiri $g$ ukerekeza hasi, ntuba zero.",
+   "pages": [
+    6
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 6204,
+   "tokensIn": 2232,
+   "tokensOut": 478,
+   "costUsd": 0.001514,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 1,
+    "note": "Ibisobanuro biruzuye kandi by'ukuri, byose bifite ishingiro mu masomo. Ariko, ibisobanuro birambuye cyane, harimo n'imibare n'urugero rutari ngombwa kuri iki kibazo cyasabye gusa ibisobanuro. Gusa ntibivanga cyangwa ngo biteze urujijo."
+   }
+  },
+  {
+   "id": "B19",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda Coulomb's law.",
+   "hint": "Fata ifomula ya Coulomb: $F=\\dfrac{kQ_1Q_2}{r^2}$.",
+   "answer": "Coulomb's law ivuga ko imbaraga (force) hagati y'uturemangingo tubiri duteye umuriro (charges) ari ngufi: ziba zikwiriye ku bwinshi bw'izo charges kandi zigabanuka cyane iyo intera yiyongereye. Muri formule: $F=\\dfrac{kQ_1Q_2}{r^2}$, aho $Q_1$ na $Q_2$ ari charges (mu coulombs), $r$ ari intera hagati yazo (m), naho $k=9.0\\times10^{9}\\ \\text{N m}^2\\text{C}^{-2}$ ari ikintu gihamya (constant) cyitwa $1/(4\\pi\\varepsilon_0)$. Ibi bisobanura ibintu bitatu by'ingenzi:\n- Imbaraga iragenwa na produit y'izo charges: niba charges ziyongereye, imbaraga nayo yiyongera.\n- Imbaraga zigabanyuka uko intera $r$ izamuka, byakabiriwe (inverse square law): niba intera izamuka kabiri, imbaraga zigabanuka kane.\n- Iyo charges zifite ibimenyetso bitandukanye (positive na negative) imbaraga ni yo ituma zikururwa (attractive); iyo zifite ibimenyetso bimwe, imbaraga zibatera kure (repulsive).\nUrugero rw'icyitonderwa mu gitabo: charges za +2 μC na −3 μC zitandukanyijwe na 0.3 m zitera imbaraga ya 0.6 N, zikurura (attractive).",
+   "pages": [
+    22
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 6185,
+   "tokensIn": 1761,
+   "tokensOut": 487,
+   "costUsd": 0.001414,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer is physically correct, complete, and well explained in Kinyarwanda. All points are grounded in the passage, including the formula, dependence on charge and distance, and the nature of the force. Pedagogy is clear, step-by-step, and includes an example."
+   }
+  },
+  {
+   "id": "B20",
+   "set": "bilingual",
+   "model": "openai:gpt-5-mini",
+   "lang": "rw",
+   "question": "Explain in Kinyarwanda what specific heat capacity is.",
+   "hint": "Fata formule: $Q = mc\\,\\Delta\\theta$ — ni yo izakwereka uko ubushyuhe (heat) bihuzwa na specific heat capacity.",
+   "answer": "Specific heat capacity (mu Cyongereza) ni ubushyuhe bukenerwa kugira ngo kilogramo imwe (1 kg) y'ikintu izamure ubushyuhe bwayo ku rugero rwa 1 kelvin (1 K) cyangwa 1 °C. Bibarwa n'umubare c mu formule $Q = mc\\,\\Delta\\theta$, aho $Q$ ari ubushyuhe (J), $m$ ari uburemere/ubwinshi (kg), $c$ ari specific heat capacity (J kg⁻¹ K⁻¹) na $\\Delta\\theta$ ari impinduka y'ubushyuhe (K cyangwa °C). Urugero: amazi afite c = 4200 J kg⁻¹ K⁻¹, bivuze ko kugira ngo 1 kg y'amazi izamuke 1 K bisaba 4200 J. Ibi bisobanura impamvu ibiyaga nka Kivu bitinda gushyuha no gukonja, kandi nicyo gituma amazi akoreshwa muri radiateri z'imodoka.",
+   "pages": [
+    17,
+    16
+   ],
+   "in_book": true,
+   "keyCoverage": 1,
+   "citationOk": true,
+   "languageOk": true,
+   "latencyMs": 5372,
+   "tokensIn": 2357,
+   "tokensOut": 387,
+   "costUsd": 0.001363,
+   "judge": {
+    "accuracy": 2,
+    "grounded": 2,
+    "pedagogy": 2,
+    "note": "Answer correctly defines specific heat capacity, uses the formula, gives a clear example, and relates to textbook context. All details are grounded and explanation is clear for a 16-year-old."
+   }
+  }
+ ]
+}

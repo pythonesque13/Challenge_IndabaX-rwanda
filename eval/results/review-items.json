@@ -1,0 +1,190 @@
+[
+ {
+  "id": "Q01-openai:gpt-4o-mini",
+  "question": "What is the difference between a base quantity and a derived quantity? Give one example of each.",
+  "lang": "en",
+  "hint": "What are the definitions of base quantities and derived quantities?",
+  "answer": "A **base quantity** is a fundamental property that can be measured directly, like length, mass, or time. For example, length is a base quantity with the unit metre (m). \n\nA **derived quantity** is obtained by combining base quantities through multiplication or division. An example of a derived quantity is velocity, which is calculated by dividing length by time. Its unit is metres per second (m/s). \n\nSo, base quantities are the building blocks of measurements, while derived quantities are formed from these building blocks.",
+  "pages": [
+   1,
+   2
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "Q04-openai:gpt-4o-mini",
+  "question": "A rectangle is (5.0 ± 0.1) cm long and (2.0 ± 0.1) cm wide. What is its area with the error?",
+  "lang": "en",
+  "hint": "What formula do you use to calculate the area of a rectangle?",
+  "answer": "To find the area of the rectangle, use the formula: \n$$A = l \times w$$ \nHere, the length $l = 5.0$ cm and the width $w = 2.0$ cm. So, \n$$A = 5.0 \times 2.0 = 10.0 \text{ cm}^2.$$ \nNext, we need to calculate the error. The absolute error in length is $0.1$ cm and in width is also $0.1$ cm. Using the formula for relative error in multiplication: \n$$\text{Relative error} = \\frac{0.1}{5.0} + \\frac{0.1}{2.0} = 0.02 + 0.05 = 0.07.$$ \nNow, multiply this relative error by the area: \n$$\text{Error in area} = 0.07 \times 10.0 = 0.7 \text{ cm}^2.$$ \nThus, the area with error is $A = (10.0 \text{ ± } 0.7) \text{ cm}^2$.",
+  "pages": [
+   3
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "Q07-openai:gpt-4o-mini",
+  "question": "A minibus starts from rest and accelerates at 2 m/s² for 5 s. What is its final velocity?",
+  "lang": "en",
+  "hint": "Use the equation $v = u + at$ to find the final velocity.",
+  "answer": "To find the final velocity, we use the equation $v = u + at$. Here, the initial velocity $u = 0$ m/s (since it starts from rest), the acceleration $a = 2$ m/s², and the time $t = 5$ s. Now, substitute the values into the equation:\nv = 0 + (2 \text{ m/s}²) \times (5 \text{ s}) = 10 \text{ m/s}.\nSo, the final velocity of the minibus is 10 m/s.",
+  "pages": [
+   5
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "Q10-openai:gpt-4o-mini",
+  "question": "Is the acceleration zero at the highest point when a ball is thrown upwards?",
+  "lang": "en",
+  "hint": "What happens to the velocity and acceleration of the ball at the highest point?",
+  "answer": "At the highest point of its path, the velocity of the ball is zero, but the acceleration is not zero. The acceleration due to gravity, $g$, is still acting downwards at approximately $9.8$ m s⁻². This means that even though the ball stops moving up for a moment, it is still being pulled down by gravity. So, the acceleration remains $g$ downwards, not zero.",
+  "pages": [
+   6
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "Q13-openai:gpt-4o-mini",
+  "question": "Are the weight of a book and the normal reaction of the table a Newton's third law pair?",
+  "lang": "en",
+  "hint": "Remember that action and reaction forces act on different bodies.",
+  "answer": "No, the weight of a book and the normal reaction of the table are not a Newton's third law pair. This is because both forces act on the same object, which is the book. The weight of the book is the gravitational pull from the Earth, while the normal reaction is the support force from the table. According to Newton's third law, action and reaction forces must act on different bodies. The third-law partner of the book's weight is actually the gravitational pull of the book on the Earth.",
+  "pages": [
+   8
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "Q16-openai:gpt-4o-mini",
+  "question": "Is work done when you carry a jerrycan horizontally at constant height?",
+  "lang": "en",
+  "hint": "Consider the direction of the force and the displacement of the jerrycan.",
+  "answer": "No work is done when carrying a jerrycan horizontally at constant height. The lifting force acts vertically, while the displacement is horizontal. Since the angle $\theta$ between the force and the displacement is 90°, the formula for work done, $W = Fd\text{cos}(\theta)$, gives $W = Fd\text{cos}(90°) = 0$. Thus, no work is done against gravity in this situation.",
+  "pages": [
+   10
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "Q19-openai:gpt-4o-mini",
+  "question": "State the principle of conservation of energy.",
+  "lang": "en",
+  "hint": "What does the principle say about energy in an isolated system?",
+  "answer": "The principle of conservation of energy states that energy cannot be created or destroyed; it can only be transformed from one form to another. This means that in an isolated system, the total energy remains constant over time. For example, when a mango falls, its potential energy converts to kinetic energy, but the total energy stays the same.",
+  "pages": [
+   11
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "Q22-openai:gpt-4o-mini",
+  "question": "What is a geostationary satellite?",
+  "lang": "en",
+  "hint": "Think about the orbit and the period of the satellite.",
+  "answer": "A geostationary satellite is a type of satellite that orbits above the equator. It moves in the same direction as the Earth's rotation. This means it takes 24 hours to complete one orbit. Because of this, it appears to stay fixed above one point on the ground. This is useful for things like television and weather satellites, as they can continuously monitor the same area.",
+  "pages": [
+   15
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "Q25-openai:gpt-4o-mini",
+  "question": "Explain the three modes of heat transfer.",
+  "lang": "en",
+  "hint": "What are the three modes of heat transfer mentioned in your book?",
+  "answer": "The three modes of heat transfer are conduction, convection, and radiation. \n\n1. **Conduction** happens in solids. When particles vibrate, they pass energy to their neighbors. For example, a metal spoon in hot tea gets hot because heat moves through the spoon by conduction.\n\n2. **Convection** occurs in liquids and gases. Warm fluid expands, becomes less dense, and rises, while cooler fluid sinks. An example is land and sea breezes near Lake Kivu, where warm air rises and cool air moves in.\n\n3. **Radiation** does not need a medium. It transfers energy through electromagnetic waves. A good example is the heat from the Sun reaching the Earth without needing air or water.",
+  "pages": [
+   18
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "Q28-openai:gpt-4o-mini",
+  "question": "Two charges of +2 µC and -3 µC are 0.3 m apart. What is the force between them?",
+  "lang": "en",
+  "hint": "Use Coulomb's law: $F = \\frac{kQ_1Q_2}{r^2}$.",
+  "answer": "To find the force between the charges, we use Coulomb's law: \n$$F = \\frac{kQ_1Q_2}{r^2}$$.\nHere, $k = 9.0 \\times 10^{9} \\text{ N m}^2 \\text{C}^{-2}$, $Q_1 = +2 \\mu C = 2 \\times 10^{-6} C$, $Q_2 = -3 \\mu C = -3 \\times 10^{-6} C$, and $r = 0.3 m$. \nNow, substitute the values:\n$$F = \\frac{9.0 \\times 10^{9} \\times (2 \\times 10^{-6}) \\times (-3 \\times 10^{-6})}{(0.3)^2}$$.\nCalculating this gives:\n$$F = \\frac{9.0 \\times 10^{9} \\times -6 \\times 10^{-12}}{0.09} = -0.6 \\text{ N}$$.\nThe negative sign indicates that the force is attractive.",
+  "pages": [
+   22
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "B01-openai:gpt-4o-mini",
+  "question": "Itegeko rya mbere rya Newton rivuga iki?",
+  "lang": "rw",
+  "hint": "Itegeko rya mbere rya Newton rivuga ku kintu kitarimo imbaraga (force).",
+  "answer": "Itegeko rya mbere rya Newton, cyangwa se itegeko ry'ubushake (law of inertia), rivuga ko ikintu kiguma mu mwanya (rest) cyangwa kigakomeza kwihuta (move) mu murongo umwe udahindutse, keretse habayeho imbaraga z'inyuma ziriho. Ibi bivuze ko ikintu gifite ingano (mass) nini gifite ubushobozi bwinshi bwo kutihindura mu ngendo zacyo. Urugero, iyo imodoka ikubise umuvuduko (brakes) vuba, abagenzi barahindukira imbere kubera iyi miterere. Ibi bituma tugira akamaro k'ibikoresho nk'imipira y'umutekano (seat belts) mu kurinda ubuzima bw'abagenzi.",
+  "pages": [
+   7
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "B04-openai:gpt-4o-mini",
+  "question": "Resistors ebyiri za 6 Ω na 3 Ω zifatanyije mu buryo bwa parallel. Resistance yose ni angahe?",
+  "lang": "rw",
+  "hint": "Fata formule yerekana uko resistance ikora mu buryo bwa parallel: $\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2}$.",
+  "answer": "Mu buryo bwa parallel, resistance zifatanyijwe zikoreshwa mu formula: $\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2}$. Aha, dufite $R_1 = 6 \text{ Ω}$ na $R_2 = 3 \text{ Ω}$. Bityo, dushyira mu formula: $\frac{1}{R} = \frac{1}{6} + \frac{1}{3}$. Kuri iyi formula, $ \frac{1}{3} = \frac{2}{6}$, bityo: $\frac{1}{R} = \frac{1}{6} + \frac{2}{6} = \frac{3}{6}$. Ibyo bituma $R = \frac{6}{3} = 2 \text{ Ω}$.",
+  "pages": [
+   25
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "B07-openai:gpt-4o-mini",
+  "question": "Umuraba (wave) ni iki?",
+  "lang": "rw",
+  "hint": "Ibyo umuraba (wave) ari byo, ni ikihe kintu cy'ingenzi gikora umuraba?",
+  "answer": "Umuraba (wave) ni igihinduka (disturbance) gishobora gutwara ingufu (energy) kuva ahantu hamwe ujya ahandi utagendanye n'ibintu (matter). Mu gihe umuraba ugezweho, ibice by'ikintu (medium) biba byikora gusa ku mwanya wa mbere (rest position). Hariho ubwoko bubiri bw'imiraba: umuraba uhuza (transverse wave) n'umuraba uhuza (longitudinal wave). Umuraba uhuza ukora mu buryo bw'ibice by'ibihuru (crests) n'ibice by'ibihuru (troughs), mu gihe umuraba uhuza ukora mu buryo bw'ibice by'ibikurura (compressions) n'ibice by'ibikurura (rarefactions).",
+  "pages": [
+   27
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "B10-openai:gpt-4o-mini",
+  "question": "Ingufu (energy) ntishobora kuremwa cyangwa gusenywa. Sobanura iri hame.",
+  "lang": "rw",
+  "hint": "Iri hame ryitwa iki mu gitabo?",
+  "answer": "Iri hame ryitwa \"Principle of conservation of energy\". Rivuga ko ingufu (energy) itashobora kuremwa cyangwa gusenywa, ahubwo ishobora gusa guhindurwamo izindi forme. Ibi bisobanura ko mu buryo bwose, ingufu zose ziri mu buryo bumwe cyangwa ubundi zigomba kuba zingana mu buryo bw'ikigereranyo. Urugero, igihe ingufu z'ikinyabiziga zikoreshwa mu kwihuta, zishobora guhinduka mu ngufu z'ubushyuhe mu gihe cy'ubushyuhe bw'ibice by'ikinyabiziga. Ibi bituma tugira umutekano mu mikoreshereze y'ingufu mu isi.  \n\nIbi biterwa n'uko ingufu zose ziri mu buryo bumwe cyangwa ubundi zigomba kuba zingana mu buryo bw'ikigereranyo. \n",
+  "pages": [
+   11
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "B13-openai:gpt-4o-mini",
+  "question": "Icyogajuru cya geostationary ni iki?",
+  "lang": "rw",
+  "hint": "Icyogajuru cya geostationary gifite ibiranga bimeze gute?",
+  "answer": "Icyogajuru (satellite) cya geostationary ni icyogajuru kizunguruka hejuru y'ikibuga cy'isi, mu cyerekezo kimwe n'uko isi ikora, kikaba gifite igihe cy'ukwezi (period) kingana n'amasaha 24. Ibi bituma kigaragara mu mwanya umwe ku isi. Icyogajuru cya geostationary gikoreshwa mu bikorwa nka televiziyo no gukurikirana ikirere. Ibi bituma abantu babona amakuru y'ikirere n'ibikorwa bya televiziyo bitabaye ngombwa ko bahindura imiyoboro.",
+  "pages": [
+   15
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "B16-openai:gpt-4o-mini",
+  "question": "Explain in Kinyarwanda: what is power and what is its unit?",
+  "lang": "rw",
+  "hint": "Icyo ushaka kumenya ni uko imbaraga (power) zigaragazwa n'ikigereranyo cy'akazi (work) gakozwe mu gihe runaka (time).",
+  "answer": "Imbaraga (power) ni igipimo cy'ukuntu akazi (work) gakozwe cyangwa ingufu (energy) zoherezwa mu gihe runaka. Icyo gipimo gikoreshwa mu kugaragaza uko akazi gakozwe mu gihe gito. Umubare w'imbaraga ubarwa ukoresheje iyi formula: $P = \\frac{W}{t}$ cyangwa $P = \\frac{E}{t}$, aho $W$ ari akazi, $E$ ari ingufu, na $t$ ari igihe. Unit y'imbaraga ni **watt (W)**, aho 1 W = 1 J s⁻¹. Ibi bivuze ko imbaraga 1 W zikoreshwa igihe akazi 1 J gakozwe mu gihe cy'1 s.",
+  "pages": [
+   12
+  ],
+  "model": "openai:gpt-4o-mini"
+ },
+ {
+  "id": "B19-openai:gpt-4o-mini",
+  "question": "Explain in Kinyarwanda Coulomb's law.",
+  "lang": "rw",
+  "hint": "Coulomb's law ivuga ku mbaraga (force) ziri hagati y'imbaraga ebyiri z'ibintu bifite amashanyarazi (charges).",
+  "answer": "Coulomb's law ivuga ko imbaraga (force) ziri hagati y'imbaraga ebyiri z'ibintu bifite amashanyarazi (charges) ziri mu buryo bw'ubusumbane. Izi mbaraga ziri mu rugero rw'ibikorwa by'imbaraga z'ibintu, kandi ziri mu rugero rw'igipimo cy'intera (distance) hagati y'ibyo bintu. Iyi niyo formula: \n$$F = \\frac{k Q_1 Q_2}{r^2}$$ \nAha, $F$ ni imbaraga, $Q_1$ na $Q_2$ ni amashanyarazi y'ibintu bibiri, $r$ ni intera hagati yabo, na $k$ ni ikintu cyihariye cy'ibintu bifite amashanyarazi. Iyi formula igaragaza ko imbaraga ziri hagati y'ibintu zishobora kuba zifatika cyangwa zishobora kwirinda, bitewe n'ubwoko bw'amashanyarazi.",
+  "pages": [
+   22
+  ],
+  "model": "openai:gpt-4o-mini"
+ }
+]
